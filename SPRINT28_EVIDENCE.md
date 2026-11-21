@@ -105,15 +105,15 @@ Read-only actual-port8000 verification after Regan's response: Magpie service Ru
 | 2.4 Monthly links reach matching figures | PASS | Monthly ledger/chart query parameters and browser destination/filter assertions; neither silently opens an all-time metric. |
 | 2.5 Two-column phone tiles, legibility/44px | PASS |320/390 normal/larger automated screenshots, no horizontal overflow, button geometry assertions and visual review; Regan's general acceptance, now supplemented by [real iPhone Home stats](docs/evidence/sprint28/phone-acceptance/01-home-quick-stats.jpg). The real image does not establish exact CSS width or target measurements. |
 | 3 All six shortcuts; Record sale selects item then opens its Sales form; works if stats fail | PASS | Real component browser flow, owner acceptance,503/auth unit/browser cases, and [real iPhone quick actions](docs/evidence/sprint28/phone-acceptance/02-home-actions-alert.jpg). Photograph shows all six entries, not the item-selection/Sales transition or a submitted sale. |
-| 4 Urgent strip/queues; no false intentional/unrecorded allocation alert; empty hidden | PARTIAL: fix built, restart/re-review pending | Independent review found an absent-listing false positive; see the dated contained fix round below. `6a82467` adds existence checks and eight regression cases. The [Home photo](docs/evidence/sprint28/phone-acceptance/02-home-actions-alert.jpg) proves rendering only, not a genuine take-down case. No alert click, sync, reconciliation or listing-ending action is inferred. |
+| 4 Urgent strip/queues; no false intentional/unrecorded allocation alert; empty hidden | PASS: post-fix restart/live/phone checked | `6a82467`, eight regression cases and Validation44900255869 both lanes green; 22 Nov service/actual-port8000 checks show take-down count0, no Home take-down entry and empty board checklist. Regan confirms STM-00002 absent from both on iPhone; [post-fix Home](docs/evidence/sprint28/phone-acceptance/08-post-fix-home-no-alert.jpg) and [board](docs/evidence/sprint28/phone-acceptance/09-post-fix-listings-board.jpg). Earlier image02 proves pre-fix rendering only, not a genuine warning; no end-listing action inferred. |
 | 5.1 All charts/priorities and all filters moved; independent from accountant export | PASS | Original chart render helpers/assertions retained in ChartsAndTrends, seven sections, category/channel/unknown/date filters; browser CSV unchanged by chart-filter edits. [Real iPhone Charts & trends](docs/evidence/sprint28/phone-acceptance/06-profit-charts-and-trends.jpg) shows the heading, four filter controls and first chart-section heading/caveat; plots, other sections and filter interactions are not pictured. |
 | 5.2 Phone estimate-vs-actual table and small-sample warnings retained | PASS | Preserved chart/table code and old Dashboard assertions moved with it; CI/browser proofs. |
 | 5.3 Listing priorities one tap from Home | PASS | What to list next link and browser viewport assertion on the actual target section. |
 | 5.4 Old anchors redirect; /dashboard still works | PASS | Redirect preserves query filter parameters; actual Profit destination/section tests. |
 | 5.5 Home fetches no chart data | PASS | Request interception/trace shows summary and preferences only, plus existing saved-health GET; chart endpoint assertions on normal/failure/navigation paths. |
 | 6 Backend/frontend tests,320/390/larger, Back/targets/keyboard and dual CI | PASS | Fix `6a82467`, Validation44900255869 both lanes green: SQLite565/1 existing skip, PostgreSQL553/13 existing skips, frontend257/browser44. Local565/1 existing skip; focused28 PASS. Router-history Back and Sprint27 keyboard gates retained; [six original iPhone images](docs/evidence/sprint28/phone-acceptance/README.md) remain earlier owner evidence, not a new post-fix phone/keyboard/Back check. |
-| 7 Deployment/restart, owner iPhone check, final head/run/closure record | PARTIAL: contained backend fix needs restart | Earlier deployment/owner acceptance and six original phone images remain historical evidence for `9078f15`; backend fix `6a82467` needs an Administrator restart and read-only verification. No new served-build or post-fix phone acceptance is claimed. |
-| 7 Independent review before CLOSED | NOT MET: DO NOT CLOSE | Independent review rejected closure on the active-listing existence blocker. Fix evidence below is for re-review, not self-approval or a CLOSED verdict. |
+| 7 Deployment/restart, owner iPhone check, final head/run/closure record | PASS: fix6a82467 live/owner-checked | 22 Nov NSSM/Waitress listener started07:52:25 Sydney, source/launch match `6a82467`, health/index/JS/CSS and both local API GETs200; DB57-table digests unchanged. Regan explicitly confirms post-restart phone result; three original hash-verified images filed with the previous six. Detailed verification and its SHA-endpoint limitation appended below. |
+| 7 Independent review before CLOSED | PENDING: independent re-review | Earlier DO NOT CLOSE verdict is retained; technical fix/restart/live/owner checks now PASS. No superseding independent verdict supplied, no self-approval or CLOSED claim. |
 
 **Recorded qualifications:** new Home Add shortcut needs more vertical scrolling at320px than the unchanged fixed-nav Add path; Profit is longer because every chart remains there; geometry fixtures are not live profit evidence; phone acceptance is verbal, with no newly supplied phone screenshots; exact restart time unavailable. Existing drawer attribution, genuine multi-unit live proof and evidence cosmetics remain separate backlog items, not changed or closed here.
 
@@ -177,3 +177,32 @@ Full local suite: **565 passed, 1 existing skip**, 207.81s, 0 network attempts. 
 | Scope / secrets | Only two backend query sites, their new test and closure docs changed; frontend and protected handoff sections 3/8 unchanged. Secret scan PASS; no credential values printed or committed. |
 
 **Backend-only fix: Administrator restart REQUIRED.** Regan should run `Restart-Service -Name Magpie` in Administrator PowerShell, then hard-refresh. No frontend changes; live collectstatic not run or needed. No migration, live save, service restart or eBay/provider call performed. No post-fix live serving/phone acceptance claimed. Stop after validation/evidence filing; Sprint 28 stays OPEN for restart/live verification and independent re-review, with no new sprint authorised.
+
+## 2026-11-22: Post-Fix Restart, Live Verification And iPhone Result
+
+**Post-fix restart/live/owner phone checks PASS; Sprint 28 remains OPEN for independent re-review, NOT CLOSED.** Regan reports: "Restarted after fix 6a82467. On my iPhone, STM-00002 no longer appears in the Home alert strip or the Listings board take-down checklist" and supplies three original JPEGs. [Images 7-9 and SHA256 manifest](docs/evidence/sprint28/phone-acceptance/README.md) are filed unchanged from attachment directory `87FD96DE-6C3B-452A-BA50-BDD8824DEA3C`; all source/copy hashes match, with no crop, conversion, redaction or recompression. Home stats/actions and the active Listings board are pictured. The empty checklist result is explicit owner testimony plus API verification, not a claim that image 9 depicts a separate empty-checklist panel. No button submission or eBay action inferred.
+
+### Actual Service And Code Identity
+
+Read-only verification of the actual NSSM/Waitress port8000 service, not a temporary development server:
+
+| Check | Result |
+|---|---|
+| Checkout | `main` at documentation head `5f276a3dfa7cff78151e465390b956a3b0af332d`, containing implementation `6a82467165d66a65bc60972061fd6b0d629724e7`; no backend/frontend diff from that implementation. Both changed query sources and `backend/serve.py` match the committed source (normalised line endings). |
+| NSSM launch | AppDirectory `D:\Magpie\app\backend`, configured Python is its `.venv\Scripts\python.exe`, configured entry `serve.py`; checked source uses Waitress. No configuration changed. |
+| Running process/port | Service Running, NSSM PID31608 -> child27844 -> listener33344 on0.0.0.0:8000. Listener created **2026-11-22 07:52:25.137479 +11:00**; query-source writes predate it. Fix commit time was21Nov22:40:50 +11:00. No Codex restart. |
+| HTTP / assets | `/api/health/`200, `/`200; root exactly matches collected index. `index-D9aeatgJ.js` and `index-C4v03QMP.css` both200 and body-match the tested frontend build. Backend-only fix leaves these assets unchanged; no collectstatic needed/performed. |
+| Runtime identity limit | No endpoint exposes a loaded-process commit SHA. The code-identity conclusion combines matching checkout/launch/source, post-fix process start, matching served assets and corrected authenticated live behaviour below; a working-tree hash alone is not presented as runtime proof. |
+
+### Corrected Live Responses
+
+At **2026-11-22 07:57:24 +11:00**, actual local GETs using an already-existing, locally validated current session (credential retained in memory only; no login/session creation):
+
+| GET | Status | Result |
+|---|---|---|
+| `/api/analytics/summary/?range=this_month` |200 | `action_counts.take_down_checklists = 0`; no `take-down` alert. |
+| `/api/channel-listings/board/` |200 | `take_down_checklist = []`, `partial_quantity = []`; two active rows, GOLD-00002 and STM-00003. STM-00002 absent. |
+
+All **57 database tables' digests unchanged** before/after the six local HTTP GETs (health, root, two assets, summary, board); database connection opened with SQLite `mode=ro`/query_only, total_changes0. No new session, live save, settings change, migration, eBay/provider call, collectstatic or service action by Codex. Original phone image bytes/hashes are preserved; no test data or screenshots manufactured.
+
+Current fix implementation/green run remain `6a82467165d66a65bc60972061fd6b0d629724e7` / [Validation44900255869](https://github.com/GoldDiggerTriangle/magpie/actions/runs/44900255869), both lanes SUCCESS (SQLite565/1 existing skip, PostgreSQL553/13 existing skips, frontend257/browser44). No new application suite/build is claimed for this evidence-only filing. Closure rows4/7 updated with the new post-fix evidence; the earlier rejected verdict/history are retained. **Only independent re-review remains; no CLOSED verdict, new sprint or further live action authorised. STOP.**
