@@ -1,0 +1,64 @@
+[
+  {
+    "screen": "add",
+    "field": "Title",
+    "before": "AUDIT UNSAVED",
+    "after": "",
+    "destination": "/add",
+    "preserved": false,
+    "protocol": "Fresh 390 normal; type harmless local text; Items nav then browser Back; no submit"
+  },
+  {
+    "screen": "lots",
+    "field": "Label",
+    "before": "AUDIT UNSAVED",
+    "after": "",
+    "destination": "/lots",
+    "preserved": false,
+    "protocol": "Fresh 390 normal; type harmless local text; Items nav then browser Back; no submit"
+  },
+  {
+    "screen": "listings",
+    "field": "Note",
+    "before": "AUDIT UNSAVED",
+    "after": "",
+    "destination": "/listings",
+    "preserved": false,
+    "protocol": "Fresh 390 normal; type harmless local text; Items nav then browser Back; no submit"
+  },
+  {
+    "screen": "buy",
+    "field": "Descriptor terms",
+    "before": "AUDIT UNSAVED",
+    "after": "",
+    "destination": "/buy-calculator",
+    "preserved": false,
+    "protocol": "Fresh 390 normal; type harmless local text; Items nav then browser Back; no submit"
+  },
+  {
+    "screen": "orders",
+    "field": "Notes",
+    "before": "AUDIT UNSAVED",
+    "after": "",
+    "destination": "/ebay/orders",
+    "preserved": false,
+    "protocol": "Fresh 390 normal; type harmless local text; Items nav then browser Back; no submit"
+  },
+  {
+    "screen": "settings",
+    "field": "Model",
+    "before": "AUDIT-UNSAVED-MODEL",
+    "after": "gpt-5.4-mini",
+    "destination": "/settings/ebay",
+    "preserved": false,
+    "protocol": "Fresh 390 normal; type harmless local text; Items nav then browser Back; no submit"
+  },
+  {
+    "screen": "lot-detail",
+    "field": "Unlocked manual share",
+    "before": "60.00",
+    "after": "40.00",
+    "preserved": false,
+    "protocol": "Fixture lot only; 390 normal; Items then Back; no save"
+  }
+]

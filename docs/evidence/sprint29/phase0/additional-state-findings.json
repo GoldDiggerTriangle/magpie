@@ -1,0 +1,26 @@
+[
+  {
+    "screen": "profit",
+    "experiment": "Collapse/reopen native adjustment details",
+    "preserved": true
+  },
+  {
+    "screen": "profit",
+    "experiment": "Items nav then Back with dirty fee adjustment",
+    "preserved": false
+  },
+  {
+    "screen": "settings",
+    "experiment": "Gold defaults edit format, close/reopen category editor; no save",
+    "before": "fixed",
+    "chosen": "auction",
+    "after": "fixed",
+    "preserved": false
+  },
+  {
+    "screen": "items",
+    "experiment": "Search GOLD-00002, open item, Back",
+    "preserved": true,
+    "destination": "/inventory?search=GOLD-00002"
+  }
+]

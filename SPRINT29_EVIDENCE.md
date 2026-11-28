@@ -1,0 +1,70 @@
+# Sprint 29 Evidence
+
+## 2026-11-28: Phase 0 Audit Only - Awaiting Review
+
+**Phase 0 COMPLETE; STOP for Regan/Claude's review. Sprint 29 is OPEN, not built or closed.** No Phase 1-4 work is authorised by this evidence. Controlling spec/kickoff v1.0, D-148; handoff v5.12. Audit/application-source baseline: `35f0906c0ffda94d7db713b75f25469c5cdc80d7` on main.
+
+### Imported Contract
+
+- Downloads `SPRINT_29_SPEC.md` and `SPRINT_29_KICKOFF.md` copied byte-for-byte under those names in `docs/specs/`; README version/source rows added. Source/copy SHA256 verified, including the staged Git blobs.
+- `MASTER_HANDOFF_UPDATE_2026-11-28_SPRINT29_LOCKED.md`: all eight Find texts matched exactly once on v5.11, then were replaced verbatim. Handoff v5.12; required metadata date updated under AGENTS.md; own section 9 entry added. No other handoff rewrite.
+- Scope is eleven screens, with Lots/Lot detail and hub/Orders separate. Home/item page are out of layout scope; only the expressly required Home-to-sale route was measured through them. Sprint 26's 76-row inventory and every existing behavioural assertion remain unchanged.
+
+### Phase 0 Checklist (Spec Section 1)
+
+| Item | Audit Status | Evidence / Qualification |
+|---|---|---|
+| 1. Eleven-screen main-state screenshots at 320/390 | PASS | [88-image index](docs/evidence/sprint29/phase0/SCREENSHOTS.md): 80 main-state captures plus 8 expanded Settings. All eleven typical states at both sizes/text sizes, empty and relevant urgent variants at both widths. Synthetic cases are explicitly labelled; no real-iPhone or new provider claim. |
+| 2. Normal/larger page heights | PASS | Table below; raw `captures.json`. Normal/larger means 16/20px root, height844, not device Dynamic Type. All 80 main-state captures have document scrollWidth == clientWidth. |
+| 3. Frequent tasks to usable controls, including keyboard and Home sale route | PASS | [41 task families / 164 measurements](SPRINT29_TASK_BASELINES.md), all targets usable. Prepared inputs, logical-activation counting and keyboard-height emulation are explicit; no final save/action. Home route 2 activations in every format. |
+| 4. Separate per-screen control inventory | PASS | [256 source control/form sites](SPRINT29_CONTROL_INVENTORY.md), 85 local state declarations, DOM samples and Settings expansion captures. Repeated/composite/mobile/full-health sites are distinguished from unique capabilities. Shared auth link and conditional families are mapped. No new gate implemented. |
+| 5. Developer-label list for all eleven | PASS | [Per-screen label review](SPRINT29_LABELS_AND_STATE.md#developer-style-or-ambiguous-label-candidates). Retain financial/source/unknown-state meaning; Add's default form has no invented developer-label issue. These are candidates, not approved replacements. |
+| 6. Unsaved-state findings | PASS | Same document plus `dirty-navigation.json` and `additional-state-findings.json`: eight screens lose a dirty buffer on route-away/Back; defaults close/reopen loses format; native Profit disclosure and Items search/Back preserve their tested state. Background overwrite risks are source-inspected, not live-induced. |
+| 7. Proposed map, named Settings sections | PASS | [Eleven-screen map and eight Settings sections](SPRINT29_LABELS_AND_STATE.md#proposed-section-map); all are proposals. Preserve confirmations, deep links, urgency, financial basis and Settings/Orders parity before retiring anything. |
+| 8. Report and stop; one/two-delivery decision | PASS for stop; OWNER REVIEW OPEN | Recommend two deliveries under section2, below. Regan/Claude choose changes and delivery split before code. No closure/implementation/phone acceptance asserted. |
+
+### Typical-State Document Heights (px)
+
+| Screen | 320 Normal | 320 Larger | 390 Normal | 390 Larger |
+|---|---|---|---|---|
+| Items | 4397 | 4890 | 4922 | 5415 |
+| Sales | 1673 | 2159 | 1593 | 2084 |
+| Profit | 12996 | 16979 | 12015 | 15738 |
+| Listings | 1745 | 2263 | 1641 | 2117 |
+| Lots | 1280 | 1615 | 1230 | 1539 |
+| Lot detail | 1881 | 2350 | 1787 | 2269 |
+| Buy calculator | 2906 | 3769 | 2790 | 3622 |
+| eBay hub | 2913 | 3567 | 2706 | 3228 |
+| eBay Orders | 1430 | 1860 | 1358 | 1785 |
+| Add | 1339 | 1671 | 1339 | 1671 |
+| Settings | 15926 | 21893 | 15449 | 19112 |
+
+Normal/larger text and prepared states are fixed in the [protocol](docs/evidence/sprint29/phase0/README.md). Counts are not directly comparable with a different sprint's data/protocol. Items can be taller at 390 because larger photo/card widths increase each single-column card's height. Profit and Settings dominate the scroll burden; Settings's audit history contributes substantially. Expanded Settings states are measured separately, not substituted for the default baseline.
+
+### Tasks And State Risks
+
+The required full route **Home -> Record a sale -> choose GOLD-00002 -> usable Sales form** takes **2 activations**. Scroll at 320 normal/larger is **839/1332px**; at 390 normal/larger **779/1241px**. It ends at the existing `#item-sales` form before Record sale; no sale is recorded. The [full task table](SPRINT29_TASK_BASELINES.md) includes filters, CSV/chart access, tracking, lot allocation, calculator, order-linking, Add Save and the Settings controls, with local-only keyboard variants.
+
+Observed route-away/Back losses: Add title, Lots create buffer, Listings note, Buy descriptor terms, Orders notes, Settings model and Lot detail manual share; additional Profit adjustment amount also resets. Add's selected files and Buy's remaining what-if inputs also live in component state, a source-inspected loss risk rather than an extra observed experiment. Profit's native details collapse/reopen keeps its buffer; Gold defaults editor close/reopen discards an unsaved format change. Items URL search survives item navigation and Back. No refresh was triggered on live forms. Source effects additionally expose changed-query overwrite risks in Lot detail, Buy and Settings; root focus refetch is not enabled, so this is not presented as a proven focus-only bug.
+
+Settings/Orders duplication is not safe to retire by matching button labels: Orders has inventory search/picker and per-line notes, whereas Settings uses item UUID input and lacks notes. Both link/quick-create/external and duplicate link/dismiss actions must retain a confirmed home and dirty-state protection. Settings's proposed sections are **eBay connection; Connection health; Listing defaults; Publishing recovery; Fees & profit engine; AI provider; Order triage; Audit log**. No Other catch-all.
+
+### Delivery Recommendation (Spec Section 2)
+
+**Two deliveries recommended, by state/route risk, not eleven-screen count.**
+
+1. Shared pattern and read-only/navigation surfaces: Items, Sales, eBay hub. Keep urgent state visible, all destinations and saved-vs-live wording.
+2. Stateful/transactional surfaces: Profit, Listings, Lots, Lot detail, Buy, Add, Orders, Settings. Agree mounted/buffered dirty-form rules first; review Settings/Orders route parity and Profit chart/export independence before regrouping.
+
+The trigger is several screens needing unsaved-work rules and possible Settings/Orders route consolidation. One delivery remains an owner option only for labels/spacing/grouping within unchanged mounted flows/routes, not a waiver of state preservation. Regan/Claude must choose the per-screen changes and resolve any shorter-page-but-longer-task trade-off after same-protocol remeasurement. No backend/migration work may enter as decluttering.
+
+### Read-Only And Verification Record
+
+- Frozen capture: **42 in-process local GETs; all57 table digests unchanged; zero SQLite writes**. Owned counts:10 items/4 sales/0 lots/1 configured default. Network denied in capture process. No login/session/user created.
+- Browser: every API response replayed, all non-GETs and external origins intercepted. Completed-stage diagnostics: **0 mutation attempts, 0 external requests, 0 page errors**. Two incidental read fallbacks (stamp quantity panel / old valuation detail) are disclosed in the protocol, not claimed as provider/business verification.
+- **88 PNGs**, SHA256/dimensions manifest; no image alteration after generation. **164/164 task endpoints usable**; **80/80 main-state documents without horizontal overflow**. Expanded Settings and dirty-buffer checks are additional evidence, not app changes.
+- Final local-only verification: health200; both existing served assets200 and byte-identical to the local compiled build. [Verification summary](docs/evidence/sprint29/phase0/verification.json) also records the exact-update/import/scope/secret checks. This is frontend replay provenance, not a new backend-build or provider-health claim.
+- Known local secret values and credential patterns checked across changed documentation/raw evidence before staging; no credential input populated. No code, dependency, settings, .env, migration, live save, eBay/provider call, restart or collectstatic change. All existing code/tests and Sprint 26 gate unchanged.
+- No fresh suite or dual-Validation claim: historical code baseline `6a824671` / [Validation44900255869](https://github.com/GoldDiggerTriangle/magpie/actions/runs/44900255869) passed both lanes before this docs-only audit (SQLite565/1 existing skip, PostgreSQL553/13 existing skips, frontend257/browser44). New implementation and new eleven-screen CI gate belong to later authorised phases.
+
+**Remaining:** Regan/Claude review this audit, choose per-screen changes and decide one delivery or two. No deployment/restart/phone check is needed for this documentation-only Phase 0. STOP; do not start Phase 1 without a separate instruction.

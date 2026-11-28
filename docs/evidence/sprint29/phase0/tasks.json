@@ -1,0 +1,3278 @@
+[
+  {
+    "screen": "items",
+    "task": "Search inventory",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/inventory; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 16,
+      "y": 105.1875,
+      "width": 288,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/inventory"
+  },
+  {
+    "screen": "sales",
+    "task": "Open linked sale item",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/sales; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 29,
+      "y": 150.1875,
+      "width": 175.921875,
+      "height": 39
+    },
+    "disabled": false,
+    "destination": "/sales"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 7007,
+    "endScrollY": 7007,
+    "box": {
+      "x": 33,
+      "y": 397.5625,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 7655,
+    "endScrollY": 7655,
+    "box": {
+      "x": 16,
+      "y": 401.5625,
+      "width": 288,
+      "height": 40
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 1883,
+    "endScrollY": 1883,
+    "box": {
+      "x": 50,
+      "y": 398.40625,
+      "width": 220,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 2055,
+    "endScrollY": 2055,
+    "box": {
+      "x": 50,
+      "y": 226.40625,
+      "width": 220,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 454,
+    "endScrollY": 454,
+    "box": {
+      "x": 33,
+      "y": 398.46875,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 626,
+    "endScrollY": 626,
+    "box": {
+      "x": 33,
+      "y": 226.46875,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach Mark ended",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 846,
+    "endScrollY": 846,
+    "box": {
+      "x": 50,
+      "y": 397.5625,
+      "width": 220,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach take-down action (urgent fixture)",
+    "state": "urgent",
+    "width": 320,
+    "large": false,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 269,
+    "endScrollY": 269,
+    "box": {
+      "x": 51,
+      "y": 397.6875,
+      "width": 168.734375,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 350,
+    "endScrollY": 350,
+    "box": {
+      "x": 33,
+      "y": 398.46875,
+      "width": 111.84375,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 522,
+    "endScrollY": 522,
+    "box": {
+      "x": 33,
+      "y": 226.46875,
+      "width": 111.84375,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Open lot detail",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 436,
+    "endScrollY": 436,
+    "box": {
+      "x": 33,
+      "y": 462.46875,
+      "width": 254,
+      "height": 172.4375
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Reach unlocked allocation",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1037,
+    "endScrollY": 1037,
+    "box": {
+      "x": 50,
+      "y": 512.75,
+      "width": 220,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 756,
+    "endScrollY": 756,
+    "box": {
+      "x": 33,
+      "y": 398.28125,
+      "width": 172.1875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 928,
+    "endScrollY": 928,
+    "box": {
+      "x": 33,
+      "y": 226.28125,
+      "width": 172.1875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "buy",
+    "task": "Expected sell price",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 550,
+    "endScrollY": 550,
+    "box": {
+      "x": 33,
+      "y": 398.96875,
+      "width": 254,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 2061,
+    "endScrollY": 2061,
+    "box": {
+      "x": 33,
+      "y": 398.09375,
+      "width": 109.203125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach Orders link",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 2069,
+    "endScrollY": 2069,
+    "box": {
+      "x": 16,
+      "y": 485.96875,
+      "width": 147.25,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach reconcile (urgent fixture)",
+    "state": "urgent",
+    "width": 320,
+    "large": false,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1006,
+    "endScrollY": 1006,
+    "box": {
+      "x": 16,
+      "y": 397.5,
+      "width": 245.328125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 40,
+    "endScrollY": 40,
+    "box": {
+      "x": 50,
+      "y": 398.46875,
+      "width": 133.53125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "orders",
+    "task": "Reach duplicate decision (urgent fixture)",
+    "state": "urgent",
+    "width": 320,
+    "large": false,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 820,
+    "endScrollY": 820,
+    "box": {
+      "x": 50,
+      "y": 522.28125,
+      "width": 150.1875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/add; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 495,
+    "endScrollY": 495,
+    "box": {
+      "x": 16,
+      "y": 611.59375,
+      "width": 95.6875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 839,
+    "endScrollY": 839,
+    "box": {
+      "x": 16,
+      "y": 267.59375,
+      "width": 95.6875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Check connection",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 32,
+      "y": 339.25,
+      "width": 256,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach listing defaults category",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 3514,
+    "endScrollY": 3514,
+    "box": {
+      "x": 33,
+      "y": 400,
+      "width": 254,
+      "height": 44
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 6708,
+    "endScrollY": 6708,
+    "box": {
+      "x": 33,
+      "y": 397.65625,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 6880,
+    "endScrollY": 6880,
+    "box": {
+      "x": 33,
+      "y": 225.65625,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach audit filter",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 7412,
+    "endScrollY": 7412,
+    "box": {
+      "x": 33,
+      "y": 399.078125,
+      "width": 254,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered)",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 5131,
+    "endScrollY": 5131,
+    "box": {
+      "x": 33,
+      "y": 398.4375,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach fee revision",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 5598,
+    "endScrollY": 5598,
+    "box": {
+      "x": 33,
+      "y": 397.84375,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "items",
+    "task": "Search inventory",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/inventory; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 20,
+      "y": 131.5,
+      "width": 280,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/inventory"
+  },
+  {
+    "screen": "sales",
+    "task": "Open linked sale item",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/sales; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 36,
+      "y": 188.5,
+      "width": 143.84375,
+      "height": 73
+    },
+    "disabled": false,
+    "destination": "/sales"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 9291,
+    "endScrollY": 9291,
+    "box": {
+      "x": 41,
+      "y": 392.34375,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 10137,
+    "endScrollY": 10137,
+    "box": {
+      "x": 20,
+      "y": 397.34375,
+      "width": 280,
+      "height": 50
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 2576,
+    "endScrollY": 2576,
+    "box": {
+      "x": 62,
+      "y": 385.96875,
+      "width": 196,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 2748,
+    "endScrollY": 2748,
+    "box": {
+      "x": 62,
+      "y": 213.96875,
+      "width": 196,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 792,
+    "endScrollY": 792,
+    "box": {
+      "x": 41,
+      "y": 391.75,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 964,
+    "endScrollY": 964,
+    "box": {
+      "x": 41,
+      "y": 219.75,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach Mark ended",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1281,
+    "endScrollY": 1281,
+    "box": {
+      "x": 62,
+      "y": 391.9375,
+      "width": 196,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach take-down action (urgent fixture)",
+    "state": "urgent",
+    "width": 320,
+    "large": true,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 528,
+    "endScrollY": 528,
+    "box": {
+      "x": 63,
+      "y": 386.34375,
+      "width": 194,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 592,
+    "endScrollY": 592,
+    "box": {
+      "x": 41,
+      "y": 391.75,
+      "width": 139.3125,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 764,
+    "endScrollY": 764,
+    "box": {
+      "x": 41,
+      "y": 219.75,
+      "width": 139.3125,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Open lot detail",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 771,
+    "endScrollY": 771,
+    "box": {
+      "x": 41,
+      "y": 399.75,
+      "width": 238,
+      "height": 183.4375
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Reach unlocked allocation",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1506,
+    "endScrollY": 1506,
+    "box": {
+      "x": 62,
+      "y": 430.4375,
+      "width": 196,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1088,
+    "endScrollY": 1088,
+    "box": {
+      "x": 41,
+      "y": 391.6875,
+      "width": 214.734375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 1752,
+    "endScrollY": 1260,
+    "box": {
+      "x": 41,
+      "y": 219.6875,
+      "width": 214.734375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "buy",
+    "task": "Expected sell price",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 822,
+    "endScrollY": 822,
+    "box": {
+      "x": 41,
+      "y": 393.875,
+      "width": 238,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 2791,
+    "endScrollY": 2791,
+    "box": {
+      "x": 41,
+      "y": 392.125,
+      "width": 136,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach Orders link",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 2723,
+    "endScrollY": 2723,
+    "box": {
+      "x": 20,
+      "y": 407.75,
+      "width": 183.546875,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach reconcile (urgent fixture)",
+    "state": "urgent",
+    "width": 320,
+    "large": true,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1344,
+    "endScrollY": 1344,
+    "box": {
+      "x": 20,
+      "y": 386.28125,
+      "width": 280,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 176,
+    "endScrollY": 176,
+    "box": {
+      "x": 62,
+      "y": 391.625,
+      "width": 166.40625,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "orders",
+    "task": "Reach duplicate decision (urgent fixture)",
+    "state": "urgent",
+    "width": 320,
+    "large": true,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1292,
+    "endScrollY": 1292,
+    "box": {
+      "x": 62,
+      "y": 442.15625,
+      "width": 187.234375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/add; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 827,
+    "endScrollY": 827,
+    "box": {
+      "x": 20,
+      "y": 553.625,
+      "width": 119.109375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 1161,
+    "endScrollY": 1161,
+    "box": {
+      "x": 20,
+      "y": 219.625,
+      "width": 119.109375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Check connection",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 31,
+    "endScrollY": 31,
+    "box": {
+      "x": 40,
+      "y": 392.34375,
+      "width": 240,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach listing defaults category",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 4185,
+    "endScrollY": 4185,
+    "box": {
+      "x": 41,
+      "y": 398.25,
+      "width": 238,
+      "height": 47
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 8118,
+    "endScrollY": 8118,
+    "box": {
+      "x": 41,
+      "y": 392.34375,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 8290,
+    "endScrollY": 8290,
+    "box": {
+      "x": 41,
+      "y": 220.34375,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach audit filter",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 9028,
+    "endScrollY": 9028,
+    "box": {
+      "x": 41,
+      "y": 393.21875,
+      "width": 238,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered)",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 6202,
+    "endScrollY": 6202,
+    "box": {
+      "x": 41,
+      "y": 391.9375,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach fee revision",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 6744,
+    "endScrollY": 6744,
+    "box": {
+      "x": 41,
+      "y": 386.34375,
+      "width": 238,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "items",
+    "task": "Search inventory",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/inventory; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 16,
+      "y": 105.1875,
+      "width": 358,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/inventory"
+  },
+  {
+    "screen": "sales",
+    "task": "Open linked sale item",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/sales; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 29,
+      "y": 150.1875,
+      "width": 228.65625,
+      "height": 39
+    },
+    "disabled": false,
+    "destination": "/sales"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 6686,
+    "endScrollY": 6686,
+    "box": {
+      "x": 33,
+      "y": 398,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 7334,
+    "endScrollY": 7334,
+    "box": {
+      "x": 16,
+      "y": 402,
+      "width": 358,
+      "height": 40
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 1783,
+    "endScrollY": 1783,
+    "box": {
+      "x": 50,
+      "y": 397.71875,
+      "width": 290,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 1955,
+    "endScrollY": 1955,
+    "box": {
+      "x": 50,
+      "y": 225.71875,
+      "width": 290,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 430,
+    "endScrollY": 430,
+    "box": {
+      "x": 33,
+      "y": 398.46875,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 602,
+    "endScrollY": 602,
+    "box": {
+      "x": 33,
+      "y": 226.46875,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach Mark ended",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 790,
+    "endScrollY": 790,
+    "box": {
+      "x": 50,
+      "y": 397.5625,
+      "width": 290,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach take-down action (urgent fixture)",
+    "state": "urgent",
+    "width": 390,
+    "large": false,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 160,
+    "endScrollY": 160,
+    "box": {
+      "x": 51,
+      "y": 398,
+      "width": 168.734375,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 326,
+    "endScrollY": 326,
+    "box": {
+      "x": 33,
+      "y": 398.46875,
+      "width": 111.84375,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 498,
+    "endScrollY": 498,
+    "box": {
+      "x": 33,
+      "y": 226.46875,
+      "width": 111.84375,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Open lot detail",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 386,
+    "endScrollY": 386,
+    "box": {
+      "x": 33,
+      "y": 488.46875,
+      "width": 324,
+      "height": 146.09375
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Reach unlocked allocation",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 943,
+    "endScrollY": 943,
+    "box": {
+      "x": 50,
+      "y": 512.40625,
+      "width": 290,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 662,
+    "endScrollY": 662,
+    "box": {
+      "x": 33,
+      "y": 397.9375,
+      "width": 172.1875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 834,
+    "endScrollY": 834,
+    "box": {
+      "x": 33,
+      "y": 225.9375,
+      "width": 172.1875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "buy",
+    "task": "Expected sell price",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 458,
+    "endScrollY": 458,
+    "box": {
+      "x": 33,
+      "y": 398.96875,
+      "width": 324,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1945,
+    "endScrollY": 1945,
+    "box": {
+      "x": 33,
+      "y": 398.09375,
+      "width": 109.203125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach Orders link",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1862,
+    "endScrollY": 1862,
+    "box": {
+      "x": 16,
+      "y": 494.90625,
+      "width": 147.25,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach reconcile (urgent fixture)",
+    "state": "urgent",
+    "width": 390,
+    "large": false,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 900,
+    "endScrollY": 900,
+    "box": {
+      "x": 16,
+      "y": 398.125,
+      "width": 245.328125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 40,
+    "endScrollY": 40,
+    "box": {
+      "x": 50,
+      "y": 398.46875,
+      "width": 133.53125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "orders",
+    "task": "Reach duplicate decision (urgent fixture)",
+    "state": "urgent",
+    "width": 390,
+    "large": false,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 692,
+    "endScrollY": 692,
+    "box": {
+      "x": 50,
+      "y": 578.28125,
+      "width": 150.1875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/add; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 495,
+    "endScrollY": 495,
+    "box": {
+      "x": 16,
+      "y": 611.59375,
+      "width": 95.6875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 839,
+    "endScrollY": 839,
+    "box": {
+      "x": 16,
+      "y": 267.59375,
+      "width": 95.6875,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Check connection",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 32,
+      "y": 274.90625,
+      "width": 326,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach listing defaults category",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 3344,
+    "endScrollY": 3344,
+    "box": {
+      "x": 33,
+      "y": 400.28125,
+      "width": 324,
+      "height": 44
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 6401,
+    "endScrollY": 6401,
+    "box": {
+      "x": 33,
+      "y": 397.625,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 6573,
+    "endScrollY": 6573,
+    "box": {
+      "x": 33,
+      "y": 225.625,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach audit filter",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 7058,
+    "endScrollY": 7058,
+    "box": {
+      "x": 33,
+      "y": 399.5625,
+      "width": 324,
+      "height": 45.59375
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered)",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 4962,
+    "endScrollY": 4962,
+    "box": {
+      "x": 33,
+      "y": 397.71875,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach fee revision",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 5350,
+    "endScrollY": 5350,
+    "box": {
+      "x": 33,
+      "y": 397.78125,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "items",
+    "task": "Search inventory",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/inventory; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 20,
+      "y": 131.5,
+      "width": 350,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/inventory"
+  },
+  {
+    "screen": "sales",
+    "task": "Open linked sale item",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/sales; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 36,
+      "y": 188.5,
+      "width": 219.890625,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/sales"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 8410,
+    "endScrollY": 8410,
+    "box": {
+      "x": 41,
+      "y": 391.53125,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 9201,
+    "endScrollY": 9201,
+    "box": {
+      "x": 20,
+      "y": 396.53125,
+      "width": 350,
+      "height": 50
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 2354,
+    "endScrollY": 2354,
+    "box": {
+      "x": 62,
+      "y": 391.8125,
+      "width": 266,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 2526,
+    "endScrollY": 2526,
+    "box": {
+      "x": 62,
+      "y": 219.8125,
+      "width": 266,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 672,
+    "endScrollY": 672,
+    "box": {
+      "x": 41,
+      "y": 391.75,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Ready Add listing [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 844,
+    "endScrollY": 844,
+    "box": {
+      "x": 41,
+      "y": 219.75,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach Mark ended",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1135,
+    "endScrollY": 1135,
+    "box": {
+      "x": 62,
+      "y": 391.59375,
+      "width": 266,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "listings",
+    "task": "Reach take-down action (urgent fixture)",
+    "state": "urgent",
+    "width": 390,
+    "large": true,
+    "start": "/listings; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 381,
+    "endScrollY": 381,
+    "box": {
+      "x": 63,
+      "y": 392.125,
+      "width": 210.421875,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/listings"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 542,
+    "endScrollY": 542,
+    "box": {
+      "x": 41,
+      "y": 391.75,
+      "width": 139.3125,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Ready Create lot [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 714,
+    "endScrollY": 714,
+    "box": {
+      "x": 41,
+      "y": 219.75,
+      "width": 139.3125,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lots",
+    "task": "Open lot detail",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/lots; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 695,
+    "endScrollY": 695,
+    "box": {
+      "x": 41,
+      "y": 425.75,
+      "width": 308,
+      "height": 157.09375
+    },
+    "disabled": false,
+    "destination": "/lots"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Reach unlocked allocation",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1425,
+    "endScrollY": 1425,
+    "box": {
+      "x": 62,
+      "y": 430.09375,
+      "width": 266,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/lots/lot-1; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1006,
+    "endScrollY": 1006,
+    "box": {
+      "x": 41,
+      "y": 392.34375,
+      "width": 214.734375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "lot-detail",
+    "task": "Ready Save manual allocation [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 1672,
+    "endScrollY": 1178,
+    "box": {
+      "x": 41,
+      "y": 220.34375,
+      "width": 214.734375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/lots/lot-1"
+  },
+  {
+    "screen": "buy",
+    "task": "Expected sell price",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 792,
+    "endScrollY": 792,
+    "box": {
+      "x": 41,
+      "y": 393.875,
+      "width": 308,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/buy-calculator; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 2679,
+    "endScrollY": 2679,
+    "box": {
+      "x": 41,
+      "y": 392,
+      "width": 136,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach Orders link",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 2384,
+    "endScrollY": 2384,
+    "box": {
+      "x": 20,
+      "y": 408.3125,
+      "width": 183.546875,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "hub",
+    "task": "Reach reconcile (urgent fixture)",
+    "state": "urgent",
+    "width": 390,
+    "large": true,
+    "start": "/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1103,
+    "endScrollY": 1103,
+    "box": {
+      "x": 20,
+      "y": 391.53125,
+      "width": 301.640625,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 156,
+    "endScrollY": 156,
+    "box": {
+      "x": 62,
+      "y": 391.625,
+      "width": 166.40625,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "orders",
+    "task": "Reach duplicate decision (urgent fixture)",
+    "state": "urgent",
+    "width": 390,
+    "large": true,
+    "start": "/ebay/orders; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 1221,
+    "endScrollY": 1221,
+    "box": {
+      "x": 62,
+      "y": 441.8125,
+      "width": 187.234375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/add; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 827,
+    "endScrollY": 827,
+    "box": {
+      "x": 20,
+      "y": 553.625,
+      "width": 119.109375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "add",
+    "task": "Ready Save item [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 1161,
+    "endScrollY": 1161,
+    "box": {
+      "x": 20,
+      "y": 219.625,
+      "width": 119.109375,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/add"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Check connection",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 0,
+    "endScrollY": 0,
+    "box": {
+      "x": 40,
+      "y": 370.65625,
+      "width": 310,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach listing defaults category",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 3869,
+    "endScrollY": 3869,
+    "box": {
+      "x": 41,
+      "y": 398.125,
+      "width": 308,
+      "height": 47
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 7697,
+    "endScrollY": 7697,
+    "box": {
+      "x": 41,
+      "y": 391.9375,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Save profit settings [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 7869,
+    "endScrollY": 7869,
+    "box": {
+      "x": 41,
+      "y": 219.9375,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach audit filter",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 8575,
+    "endScrollY": 8575,
+    "box": {
+      "x": 41,
+      "y": 393.8125,
+      "width": 308,
+      "height": 57
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered)",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 5811,
+    "endScrollY": 5811,
+    "box": {
+      "x": 41,
+      "y": 392.21875,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach fee revision",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/settings/ebay; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 0,
+    "scroll": 6348,
+    "endScrollY": 6348,
+    "box": {
+      "x": 41,
+      "y": 391.625,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "home-sale-flow",
+    "task": "Home -> Record a sale -> GOLD-00002 -> usable Sales form",
+    "width": 320,
+    "large": false,
+    "start": "Home top; 10 owned items; fresh context; no saved work",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 839,
+    "endScrollY": 839,
+    "box": {
+      "x": 33,
+      "y": 485.34375,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83#item-sales"
+  },
+  {
+    "screen": "home-sale-flow",
+    "task": "Home -> Record a sale -> GOLD-00002 -> usable Sales form",
+    "width": 320,
+    "large": true,
+    "start": "Home top; 10 owned items; fresh context; no saved work",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 1332,
+    "endScrollY": 1332,
+    "box": {
+      "x": 41,
+      "y": 391.71875,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83#item-sales"
+  },
+  {
+    "screen": "home-sale-flow",
+    "task": "Home -> Record a sale -> GOLD-00002 -> usable Sales form",
+    "width": 390,
+    "large": false,
+    "start": "Home top; 10 owned items; fresh context; no saved work",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 779,
+    "endScrollY": 779,
+    "box": {
+      "x": 33,
+      "y": 485.34375,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83#item-sales"
+  },
+  {
+    "screen": "home-sale-flow",
+    "task": "Home -> Record a sale -> GOLD-00002 -> usable Sales form",
+    "width": 390,
+    "large": true,
+    "start": "Home top; 10 owned items; fresh context; no saved work",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 1241,
+    "endScrollY": 1241,
+    "box": {
+      "x": 41,
+      "y": 396.09375,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83#item-sales"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 2233,
+    "endScrollY": 2233,
+    "box": {
+      "x": 33,
+      "y": 226.09375,
+      "width": 109.203125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 770,
+    "endScrollY": 212,
+    "box": {
+      "x": 50,
+      "y": 226.46875,
+      "width": 133.53125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered) [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 5303,
+    "endScrollY": 5303,
+    "box": {
+      "x": 33,
+      "y": 226.4375,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 6683,
+    "endScrollY": 6683,
+    "box": {
+      "x": 33,
+      "y": 399.6875,
+      "width": 254,
+      "height": 44
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 11701,
+    "endScrollY": 6855,
+    "box": {
+      "x": 33,
+      "y": 227.6875,
+      "width": 254,
+      "height": 44
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 7668,
+    "endScrollY": 7668,
+    "box": {
+      "x": 48,
+      "y": 398.1875,
+      "width": 227,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 5,
+    "scroll": 11558,
+    "endScrollY": 7840,
+    "box": {
+      "x": 48,
+      "y": 226.1875,
+      "width": 227,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 6198,
+    "endScrollY": 6198,
+    "box": {
+      "x": 33,
+      "y": 397.53125,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 6370,
+    "endScrollY": 6370,
+    "box": {
+      "x": 33,
+      "y": 225.53125,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 2963,
+    "endScrollY": 2963,
+    "box": {
+      "x": 41,
+      "y": 220.125,
+      "width": 136,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 1130,
+    "endScrollY": 348,
+    "box": {
+      "x": 62,
+      "y": 219.625,
+      "width": 166.40625,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered) [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 6374,
+    "endScrollY": 6374,
+    "box": {
+      "x": 41,
+      "y": 219.9375,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 8445,
+    "endScrollY": 8445,
+    "box": {
+      "x": 41,
+      "y": 385.65625,
+      "width": 238,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 15333,
+    "endScrollY": 8617,
+    "box": {
+      "x": 41,
+      "y": 213.65625,
+      "width": 238,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 9217,
+    "endScrollY": 9217,
+    "box": {
+      "x": 56,
+      "y": 386.0625,
+      "width": 211,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 5,
+    "scroll": 13843,
+    "endScrollY": 9389,
+    "box": {
+      "x": 56,
+      "y": 214.0625,
+      "width": 211,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 7490,
+    "endScrollY": 7490,
+    "box": {
+      "x": 41,
+      "y": 391.78125,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 7662,
+    "endScrollY": 7662,
+    "box": {
+      "x": 41,
+      "y": 219.78125,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 2117,
+    "endScrollY": 2117,
+    "box": {
+      "x": 33,
+      "y": 226.09375,
+      "width": 109.203125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 212,
+    "endScrollY": 212,
+    "box": {
+      "x": 50,
+      "y": 226.46875,
+      "width": 133.53125,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered) [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 5134,
+    "endScrollY": 5134,
+    "box": {
+      "x": 33,
+      "y": 225.71875,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 6315,
+    "endScrollY": 6315,
+    "box": {
+      "x": 33,
+      "y": 400.265625,
+      "width": 324,
+      "height": 44
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 11031,
+    "endScrollY": 6487,
+    "box": {
+      "x": 33,
+      "y": 228.265625,
+      "width": 324,
+      "height": 44
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 7262,
+    "endScrollY": 7262,
+    "box": {
+      "x": 48,
+      "y": 398.0625,
+      "width": 297,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 5,
+    "scroll": 10836,
+    "endScrollY": 7434,
+    "box": {
+      "x": 48,
+      "y": 226.0625,
+      "width": 297,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 5949,
+    "endScrollY": 5949,
+    "box": {
+      "x": 33,
+      "y": 398.46875,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 6121,
+    "endScrollY": 6121,
+    "box": {
+      "x": 33,
+      "y": 226.46875,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "buy",
+    "task": "Reach Bought it [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 2851,
+    "endScrollY": 2851,
+    "box": {
+      "x": 41,
+      "y": 220,
+      "width": 136,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/buy-calculator"
+  },
+  {
+    "screen": "orders",
+    "task": "Ready Link to item [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 1110,
+    "endScrollY": 328,
+    "box": {
+      "x": 62,
+      "y": 219.625,
+      "width": 166.40625,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/ebay/orders"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach AI save (key not entered) [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 5983,
+    "endScrollY": 5983,
+    "box": {
+      "x": 41,
+      "y": 220.21875,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 7558,
+    "endScrollY": 7558,
+    "box": {
+      "x": 41,
+      "y": 398.765625,
+      "width": 308,
+      "height": 47
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach defaults review [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 2,
+    "scroll": 13396,
+    "endScrollY": 7730,
+    "box": {
+      "x": 41,
+      "y": 226.765625,
+      "width": 308,
+      "height": 47
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 8581,
+    "endScrollY": 8581,
+    "box": {
+      "x": 56,
+      "y": 391.90625,
+      "width": 281,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Reach Save confirmed fee version [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 5,
+    "scroll": 12717,
+    "endScrollY": 8753,
+    "box": {
+      "x": 56,
+      "y": 219.90625,
+      "width": 281,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top; existing owned defaults/calendar or owned GOLD price/cost; local disclosure/review only",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 7068,
+    "endScrollY": 7068,
+    "box": {
+      "x": 41,
+      "y": 392.375,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  },
+  {
+    "screen": "settings",
+    "task": "Ready Calculate fee what-if [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Fresh top and same prepared fixture; writable field focus;844 ->500 emulation; no submit",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 7240,
+    "endScrollY": 7240,
+    "box": {
+      "x": 41,
+      "y": 220.375,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/settings/ebay"
+  }
+]

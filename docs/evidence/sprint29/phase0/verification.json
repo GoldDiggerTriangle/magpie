@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-28",
+  "baseline": "35f0906c0ffda94d7db713b75f25469c5cdc80d7",
+  "handoff": {
+    "version": "v5.12",
+    "exactFindMatchCounts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "otherChanges": "Required AGENTS metadata date and one Codex section 9 entry only"
+  },
+  "imports": {
+    "spec": "v1.0 LOCKED",
+    "kickoff": "v1.0",
+    "sourceBytesMatch": true,
+    "stagedBlobBytesMatch": true
+  },
+  "scope": {
+    "applicationSourceUnchanged": true,
+    "existingTestsAndSprint26GateUnchanged": true,
+    "phase1Started": false,
+    "liveSaves": 0,
+    "providerCalls": 0,
+    "restarts": 0,
+    "collectstaticRuns": 0
+  },
+  "secretScan": {
+    "knownLocalSecretsAndWindowsUserBackupPassphraseChecked": true,
+    "credentialPatternsChecked": true,
+    "findings": 0,
+    "secretValuesIncluded": false
+  },
+  "served": {
+    "health": 200,
+    "assets": [
+      {
+        "name": "index-D9aeatgJ.js",
+        "status": 200,
+        "matches_local_build": true,
+        "sha256": "c001e23bdad42914d5c3454b1535b20fc48afe1a99f6f51b2a1a45873108d247"
+      },
+      {
+        "name": "index-C4v03QMP.css",
+        "status": 200,
+        "matches_local_build": true,
+        "sha256": "20e8e6c51002169ec5050a6397c02586835b11f5450cca52c66a4c324bc1d218"
+      }
+    ],
+    "provider_calls": 0,
+    "writes": 0
+  },
+  "review": "Phase 0 awaiting Regan/Claude; not implementation acceptance"
+}
