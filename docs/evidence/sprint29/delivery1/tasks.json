@@ -40,6 +40,86 @@
     "destination": "/sales"
   },
   {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 212,
+    "endScrollY": 212,
+    "box": {
+      "x": 33,
+      "y": 397.5625,
+      "width": 254,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit?tab=export"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 212,
+    "endScrollY": 212,
+    "box": {
+      "x": 0,
+      "y": 401.5625,
+      "width": 379.078125,
+      "height": 40
+    },
+    "disabled": false,
+    "destination": "/profit?tab=charts"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 1969,
+    "endScrollY": 1969,
+    "box": {
+      "x": 50,
+      "y": 397.6875,
+      "width": 220,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 2141,
+    "endScrollY": 2141,
+    "box": {
+      "x": 50,
+      "y": 225.6875,
+      "width": 220,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
     "screen": "hub",
     "task": "Reach Orders link",
     "state": "typical",
@@ -258,6 +338,86 @@
     },
     "disabled": false,
     "destination": "/sales"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 432,
+    "endScrollY": 432,
+    "box": {
+      "x": 41,
+      "y": 392.21875,
+      "width": 238,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit?tab=export"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 377,
+    "endScrollY": 377,
+    "box": {
+      "x": 0,
+      "y": 397.21875,
+      "width": 473.34375,
+      "height": 50
+    },
+    "disabled": false,
+    "destination": "/profit?tab=charts"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 2647,
+    "endScrollY": 2647,
+    "box": {
+      "x": 62,
+      "y": 385.5,
+      "width": 196,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 320,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 2819,
+    "endScrollY": 2819,
+    "box": {
+      "x": 62,
+      "y": 213.5,
+      "width": 196,
+      "height": 72
+    },
+    "disabled": false,
+    "destination": "/profit"
   },
   {
     "screen": "hub",
@@ -480,6 +640,86 @@
     "destination": "/sales"
   },
   {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 185,
+    "endScrollY": 185,
+    "box": {
+      "x": 33,
+      "y": 398.21875,
+      "width": 324,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit?tab=export"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 185,
+    "endScrollY": 185,
+    "box": {
+      "x": 11,
+      "y": 402.21875,
+      "width": 379.078125,
+      "height": 40
+    },
+    "disabled": false,
+    "destination": "/profit?tab=charts"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 1866,
+    "endScrollY": 1866,
+    "box": {
+      "x": 50,
+      "y": 397.65625,
+      "width": 290,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": false,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 2038,
+    "endScrollY": 2038,
+    "box": {
+      "x": 50,
+      "y": 225.65625,
+      "width": 290,
+      "height": 48
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
     "screen": "hub",
     "task": "Reach Orders link",
     "state": "typical",
@@ -698,6 +938,86 @@
     },
     "disabled": false,
     "destination": "/sales"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach accountant CSV",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 315,
+    "endScrollY": 315,
+    "box": {
+      "x": 41,
+      "y": 391.53125,
+      "width": 308,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit?tab=export"
+  },
+  {
+    "screen": "profit",
+    "task": "Reach chart range",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 1,
+    "scroll": 300,
+    "endScrollY": 300,
+    "box": {
+      "x": 0,
+      "y": 396.53125,
+      "width": 473.34375,
+      "height": 50
+    },
+    "disabled": false,
+    "destination": "/profit?tab=charts"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "/profit; fresh context/top, default sections; snapshot reset",
+    "status": "USABLE",
+    "taps": 3,
+    "scroll": 2397,
+    "endScrollY": 2397,
+    "box": {
+      "x": 62,
+      "y": 391.65625,
+      "width": 266,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit"
+  },
+  {
+    "screen": "profit",
+    "task": "Ready Confirm audited adjustment [keyboard viewport]",
+    "state": "typical",
+    "width": 390,
+    "large": true,
+    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
+    "status": "USABLE",
+    "taps": 4,
+    "scroll": 2569,
+    "endScrollY": 2569,
+    "box": {
+      "x": 62,
+      "y": 219.65625,
+      "width": 266,
+      "height": 60
+    },
+    "disabled": false,
+    "destination": "/profit"
   },
   {
     "screen": "hub",
@@ -1514,325 +1834,5 @@
     },
     "disabled": false,
     "destination": "/settings/ebay?tab=fees-profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach accountant CSV",
-    "state": "typical",
-    "width": 320,
-    "large": false,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 212,
-    "endScrollY": 212,
-    "box": {
-      "x": 33,
-      "y": 397.5625,
-      "width": 254,
-      "height": 48
-    },
-    "disabled": false,
-    "destination": "/profit?tab=export"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach chart range",
-    "state": "typical",
-    "width": 320,
-    "large": false,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 212,
-    "endScrollY": 212,
-    "box": {
-      "x": 0,
-      "y": 401.5625,
-      "width": 379.078125,
-      "height": 40
-    },
-    "disabled": false,
-    "destination": "/profit?tab=charts"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment",
-    "state": "typical",
-    "width": 320,
-    "large": false,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 3,
-    "scroll": 1969,
-    "endScrollY": 1969,
-    "box": {
-      "x": 50,
-      "y": 397.6875,
-      "width": 220,
-      "height": 48
-    },
-    "disabled": false,
-    "destination": "/profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment [keyboard viewport]",
-    "state": "typical",
-    "width": 320,
-    "large": false,
-    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
-    "status": "USABLE",
-    "taps": 4,
-    "scroll": 2141,
-    "endScrollY": 2141,
-    "box": {
-      "x": 50,
-      "y": 225.6875,
-      "width": 220,
-      "height": 48
-    },
-    "disabled": false,
-    "destination": "/profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach accountant CSV",
-    "state": "typical",
-    "width": 320,
-    "large": true,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 432,
-    "endScrollY": 432,
-    "box": {
-      "x": 41,
-      "y": 392.21875,
-      "width": 238,
-      "height": 60
-    },
-    "disabled": false,
-    "destination": "/profit?tab=export"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach chart range",
-    "state": "typical",
-    "width": 320,
-    "large": true,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 377,
-    "endScrollY": 377,
-    "box": {
-      "x": 0,
-      "y": 397.21875,
-      "width": 473.34375,
-      "height": 50
-    },
-    "disabled": false,
-    "destination": "/profit?tab=charts"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment",
-    "state": "typical",
-    "width": 320,
-    "large": true,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 3,
-    "scroll": 2647,
-    "endScrollY": 2647,
-    "box": {
-      "x": 62,
-      "y": 385.5,
-      "width": 196,
-      "height": 72
-    },
-    "disabled": false,
-    "destination": "/profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment [keyboard viewport]",
-    "state": "typical",
-    "width": 320,
-    "large": true,
-    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
-    "status": "USABLE",
-    "taps": 4,
-    "scroll": 2819,
-    "endScrollY": 2819,
-    "box": {
-      "x": 62,
-      "y": 213.5,
-      "width": 196,
-      "height": 72
-    },
-    "disabled": false,
-    "destination": "/profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach accountant CSV",
-    "state": "typical",
-    "width": 390,
-    "large": false,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 185,
-    "endScrollY": 185,
-    "box": {
-      "x": 33,
-      "y": 398.21875,
-      "width": 324,
-      "height": 48
-    },
-    "disabled": false,
-    "destination": "/profit?tab=export"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach chart range",
-    "state": "typical",
-    "width": 390,
-    "large": false,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 185,
-    "endScrollY": 185,
-    "box": {
-      "x": 11,
-      "y": 402.21875,
-      "width": 379.078125,
-      "height": 40
-    },
-    "disabled": false,
-    "destination": "/profit?tab=charts"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment",
-    "state": "typical",
-    "width": 390,
-    "large": false,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 3,
-    "scroll": 1866,
-    "endScrollY": 1866,
-    "box": {
-      "x": 50,
-      "y": 397.65625,
-      "width": 290,
-      "height": 48
-    },
-    "disabled": false,
-    "destination": "/profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment [keyboard viewport]",
-    "state": "typical",
-    "width": 390,
-    "large": false,
-    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
-    "status": "USABLE",
-    "taps": 4,
-    "scroll": 2038,
-    "endScrollY": 2038,
-    "box": {
-      "x": 50,
-      "y": 225.65625,
-      "width": 290,
-      "height": 48
-    },
-    "disabled": false,
-    "destination": "/profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach accountant CSV",
-    "state": "typical",
-    "width": 390,
-    "large": true,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 315,
-    "endScrollY": 315,
-    "box": {
-      "x": 41,
-      "y": 391.53125,
-      "width": 308,
-      "height": 60
-    },
-    "disabled": false,
-    "destination": "/profit?tab=export"
-  },
-  {
-    "screen": "profit",
-    "task": "Reach chart range",
-    "state": "typical",
-    "width": 390,
-    "large": true,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 1,
-    "scroll": 300,
-    "endScrollY": 300,
-    "box": {
-      "x": 0,
-      "y": 396.53125,
-      "width": 473.34375,
-      "height": 50
-    },
-    "disabled": false,
-    "destination": "/profit?tab=charts"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment",
-    "state": "typical",
-    "width": 390,
-    "large": true,
-    "start": "/profit; fresh context/top, default sections; snapshot reset",
-    "status": "USABLE",
-    "taps": 3,
-    "scroll": 2397,
-    "endScrollY": 2397,
-    "box": {
-      "x": 62,
-      "y": 391.65625,
-      "width": 266,
-      "height": 60
-    },
-    "disabled": false,
-    "destination": "/profit"
-  },
-  {
-    "screen": "profit",
-    "task": "Ready Confirm audited adjustment [keyboard viewport]",
-    "state": "typical",
-    "width": 390,
-    "large": true,
-    "start": "Same fixture; writable field focus, viewport height844 ->500; emulation not real iOS",
-    "status": "USABLE",
-    "taps": 4,
-    "scroll": 2569,
-    "endScrollY": 2569,
-    "box": {
-      "x": 62,
-      "y": 219.65625,
-      "width": 266,
-      "height": 60
-    },
-    "disabled": false,
-    "destination": "/profit"
   }
 ]

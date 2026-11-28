@@ -27,9 +27,9 @@
 | profit / Accountant export | 390 / larger | 1632 | [profit--tab-accountant-export--390-large.png](screenshots/profit--tab-accountant-export--390-large.png) |
 | profit / Accountant export | 390 / normal | 1326 | [profit--tab-accountant-export--390-normal.png](screenshots/profit--tab-accountant-export--390-normal.png) |
 | profit / Charts & trends | 320 / larger | 5915 | [profit--tab-charts-trends--320-large.png](screenshots/profit--tab-charts-trends--320-large.png) |
-| profit / Charts & trends | 320 / normal | 4753 | [profit--tab-charts-trends--320-normal.png](screenshots/profit--tab-charts-trends--320-normal.png) |
+| profit / Charts & trends | 320 / normal | 4773 | [profit--tab-charts-trends--320-normal.png](screenshots/profit--tab-charts-trends--320-normal.png) |
 | profit / Charts & trends | 390 / larger | 5837 | [profit--tab-charts-trends--390-large.png](screenshots/profit--tab-charts-trends--390-large.png) |
-| profit / Charts & trends | 390 / normal | 4726 | [profit--tab-charts-trends--390-normal.png](screenshots/profit--tab-charts-trends--390-normal.png) |
+| profit / Charts & trends | 390 / normal | 4746 | [profit--tab-charts-trends--390-normal.png](screenshots/profit--tab-charts-trends--390-normal.png) |
 | profit / typical | 320 / larger | 9999 | [profit--typical--320-large.png](screenshots/profit--typical--320-large.png) |
 | profit / typical | 320 / normal | 7739 | [profit--typical--320-normal.png](screenshots/profit--typical--320-normal.png) |
 | profit / typical | 390 / larger | 9129 | [profit--typical--390-large.png](screenshots/profit--typical--390-large.png) |

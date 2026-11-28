@@ -1,5 +1,7 @@
 {
-  "unknownReadFallbacks": [],
+  "unknownReadFallbacks": [
+    "/api/items/f6c97a0b-7758-4a4d-8ffa-d79a318e17f1/ebay-quantity/"
+  ],
   "blockedMutationAttempts": [],
   "blockedExternalOrigins": [],
   "pageErrors": []

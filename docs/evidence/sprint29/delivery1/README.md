@@ -4,7 +4,7 @@
 
 ## Safety And Provenance
 
-- Browser measurements replay the unchanged Phase 0 `owned-snapshots.json`, not fresh live API data. Synthetic empty/urgent/conditional states retain their explicit Phase 0 meanings. All browser API requests are intercepted; non-GETs and external origins are blocked. Local HTML/source/assets and existing owned-photo GETs alone reach local servers. No credential field is populated, no provider call or live save is made.
+- Final browser measurements use the compiled production assets on an isolated preview, matching Phase0's compiled-assets mode; [asset bytes/hashes](compiled-preview.json) match the local build. They replay the unchanged Phase 0 `owned-snapshots.json`, not fresh live API data. Synthetic empty/urgent/conditional states retain their explicit Phase 0 meanings. All browser API requests are intercepted; non-GETs and external origins are blocked. Local HTML/compiled assets and existing owned-photo GETs alone reach local servers. No credential field is populated, no provider call or live save is made.
 - Separate CI fixtures also intercept every API/external request. Only specifically tested actions receive synthetic responses. Test-only source probes and `/probe/editor` are not production routes or attributes. Supplemental shared editor controls are not claimed to be on Settings.
 - Source changes are confined to the five authorised screens, shared menu navigation and existing reconnect destinations. No backend, dependency, migration, Home/item layout, two-row nav, financial formula, listing gate or eBay action implementation changes. The six deferred screens and Sprint26 gate are protected by baseline source digests.
 

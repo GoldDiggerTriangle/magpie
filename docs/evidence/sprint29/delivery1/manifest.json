@@ -135,7 +135,7 @@
       "path": "screenshots/profit--tab-accountant-export--390-normal.png",
       "width": 390,
       "height": 1326,
-      "sha256": "2136756d087225d1e4f5ee63f92128bce669f33071150134d0f2095a328d742f"
+      "sha256": "9c8c38e2591a17e55737f47dfb3f1aaef64561017dba1178e9286594fc94fdb5"
     },
     {
       "path": "screenshots/profit--tab-charts-trends--320-large.png",
@@ -146,8 +146,8 @@
     {
       "path": "screenshots/profit--tab-charts-trends--320-normal.png",
       "width": 320,
-      "height": 4753,
-      "sha256": "e44693283b15876503b52d2978d2e2dd05b039ab159c0eeb491e017b6682ecb2"
+      "height": 4773,
+      "sha256": "d61d1837834d5e359fde29975909407d83e06750a09d6e3bc6e178ff7cdce388"
     },
     {
       "path": "screenshots/profit--tab-charts-trends--390-large.png",
@@ -158,8 +158,8 @@
     {
       "path": "screenshots/profit--tab-charts-trends--390-normal.png",
       "width": 390,
-      "height": 4726,
-      "sha256": "e47c6d068f5857824a6e08085d8fe6eb18797da2111e1d8a76710574d8f845f2"
+      "height": 4746,
+      "sha256": "0f013f4890708bbe6cf03fb19bfc2d050402fa9f9c0b681e3a5210bc0b0b617f"
     },
     {
       "path": "screenshots/profit--typical--320-large.png",
@@ -315,7 +315,7 @@
       "path": "screenshots/settings--tab-audit-log--320-normal.png",
       "width": 320,
       "height": 7860,
-      "sha256": "50f913cf412543094ec5d8d254cdd07ed264f0a938d6b47d928b1a33106f0253"
+      "sha256": "eadaf2a8a270b1699e2317d1f2dc1fa307c00e626617423bb9202d0c696b5a82"
     },
     {
       "path": "screenshots/settings--tab-audit-log--390-large.png",
@@ -486,5 +486,5 @@
       "sha256": "711c52b143fbf3955d5cb2a240e05c61a87244a5cd25d557f4be94f879f4497f"
     }
   ],
-  "auditDriverSha256": "972fef2a4fe161ec4805eded558b327fe388d7f4d7d04a53ca110e451e95bdfe"
+  "auditDriverSha256": "a5ba834cdf4705f4a24cd268eef3e530eb4a982c64f85368b4d26be1b9858343"
 }
