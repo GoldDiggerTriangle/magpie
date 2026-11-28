@@ -43,7 +43,7 @@ test("expired access alone has no reconnect banner; unrelated success does not h
   data.operations = [{ operation: "taxonomy.tree", api: "Taxonomy", principal: "application", last_success: { time: "2026-11-17T03:02:00Z", http_status: 200, count: 1 }, current_failure: null, warnings: null }];
   result.client.setQueryData(["ebay-connection-health"], data);
   expect(await screen.findByText(/cause not confirmed/, { selector: "p" })).toBeVisible();
-  expect(screen.getByRole("link", { name: "Check eBay connection in Settings" })).toHaveAttribute("href", "/settings/ebay");
+  expect(screen.getByRole("link", { name: "Check eBay connection in Settings" })).toHaveAttribute("href", "/settings/ebay#connection-health");
 });
 
 test("seller disconnected, impending expiry, outage and confirmed reconnect are distinct", async () => {

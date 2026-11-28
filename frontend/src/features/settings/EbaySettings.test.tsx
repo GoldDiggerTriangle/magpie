@@ -2,6 +2,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, expect, test, vi } from "vitest";
+import { MemoryRouter } from "react-router-dom";
 
 import { EbaySettings } from "./EbaySettings";
 import type { AIStatus, EbayStatus } from "../../types";
@@ -147,23 +148,25 @@ beforeEach(() => {
   mocks.startEbayConnect.mockResolvedValue({ consent_url: "https://signin.sandbox.ebay.test/consent?state=abc" });
 });
 
-function renderSettings() {
+function renderSettings(tab = "ebay-connection") {
   const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   return render(
     <QueryClientProvider client={client}>
-      <EbaySettings />
+      <MemoryRouter initialEntries={[`/settings/ebay?tab=${tab}`]}><EbaySettings /></MemoryRouter>
     </QueryClientProvider>
   );
 }
 
 test("EbaySettings renders sandbox status, readiness counts, and audit rows", async () => {
+  const user = userEvent.setup();
   renderSettings();
 
   expect(await screen.findAllByText("SANDBOX")).toHaveLength(2);
   expect(screen.getByText("fake_sandbox_seller")).toBeInTheDocument();
   expect(screen.getByText("Payment")).toBeInTheDocument();
   expect(screen.getByText("1")).toBeInTheDocument();
-  expect(screen.getByRole("button", { name: "Sync eBay Orders" })).toBeInTheDocument();
+  await user.click(screen.getByRole("tab", { name: "Order triage" }));
+  expect(screen.getByRole("button", { name: "Sync eBay Orders" })).toBeVisible();
   expect(screen.getAllByText("ebay.connect.completed").length).toBeGreaterThan(0);
   expect(screen.getByText("AI Provider")).toBeInTheDocument();
   expect(screen.getByDisplayValue("gpt-5.4-mini")).toBeInTheDocument();
@@ -175,14 +178,14 @@ test("EbaySettings renders nonzero sub-cent AI usage as less than one cent", asy
     monthly_usage_usd: "0.000100"
   });
 
-  renderSettings();
+  renderSettings("ai-provider");
 
   expect(await screen.findByText("<$0.01")).toBeInTheDocument();
 });
 
 test("EbaySettings saves an encrypted AI key without displaying it", async () => {
   const user = userEvent.setup();
-  renderSettings();
+  renderSettings("ai-provider");
 
   await screen.findByText("AI Provider");
   await user.type(screen.getByLabelText("API key"), "unit-test-openai-key");
@@ -200,7 +203,7 @@ test("EbaySettings saves an encrypted AI key without displaying it", async () =>
 test("EbaySettings updates the AI model without resubmitting the stored key", async () => {
   const user = userEvent.setup();
   mocks.getAIStatus.mockResolvedValue(aiConnectedStatus);
-  renderSettings();
+  renderSettings("ai-provider");
 
   await screen.findByText("Configured");
   const model = screen.getByLabelText("Model");
@@ -220,7 +223,7 @@ test("EbaySettings updates the AI model without resubmitting the stored key", as
 test("EbaySettings confirms before disconnecting AI", async () => {
   const user = userEvent.setup();
   mocks.getAIStatus.mockResolvedValue(aiConnectedStatus);
-  renderSettings();
+  renderSettings("ai-provider");
 
   await user.click(await screen.findByRole("button", { name: "Disconnect AI" }));
   expect(screen.getByText("Disconnect AI provider?")).toBeInTheDocument();
@@ -232,7 +235,7 @@ test("EbaySettings confirms before disconnecting AI", async () => {
 
 test("EbaySettings manually starts order sync and shows counts", async () => {
   const user = userEvent.setup();
-  renderSettings();
+  renderSettings("order-triage");
 
   await user.click(await screen.findByRole("button", { name: "Sync eBay Orders" }));
 

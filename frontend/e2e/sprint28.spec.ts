@@ -101,9 +101,12 @@ if (phase === "after") {
     await expect(page.getByTestId("destination")).toHaveText("/profit?chart_range=6m#estimate-vs-actual");
     await expect(page.getByRole("heading",{name:"Charts & trends"})).toBeVisible();
     for(const name of ["Realised P&L over time","Estimate vs actual","Revenue / net proceeds","Margin by category","Sell-through & time-to-sale","Aging inventory","What's worth listing next"]) await expect(page.getByRole("heading",{name,exact:true})).toBeAttached();
+    await page.getByRole("tab",{name:"Accountant export",exact:true}).click();
     const csv=page.getByRole("link",{name:/Download CSV/}); const before=await csv.getAttribute("href");
+    await page.getByRole("tab",{name:"Charts & trends",exact:true}).click();
     await page.getByRole("group",{name:"Chart filters"}).getByRole("combobox",{name:"Range",exact:true}).selectOption("this_month");
     await expect(page.getByTestId("destination")).toContainText("chart_range=this_month");
+    await page.getByRole("tab",{name:"Accountant export",exact:true}).click();
     expect(await csv.getAttribute("href")).toBe(before);
     expect(proof.errors).toEqual([]);
   });

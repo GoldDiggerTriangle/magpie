@@ -3,6 +3,7 @@ import { render, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, expect, test, vi } from "vitest";
+import userEvent from "@testing-library/user-event";
 
 import type { ProfitLedger } from "../../types";
 import { ProfitPage } from "./ProfitPage";
@@ -32,7 +33,7 @@ beforeEach(() => {
 test("ProfitPage renders realised ledger losses and fee provenance", async () => {
   renderWithClient(<ProfitPage />);
 
-  expect(await screen.findByText("Realised profit ledger")).toBeInTheDocument();
+  expect(await screen.findByRole("heading", { name: "Profit" })).toBeInTheDocument();
   expect(await screen.findByText("Loss-making test sale")).toBeInTheDocument();
   expect(screen.getAllByText("-$50.00").length).toBeGreaterThan(0);
   expect(screen.getAllByText("Fees (actual recorded)").length).toBeGreaterThan(0);
@@ -42,11 +43,13 @@ test("ProfitPage renders realised ledger losses and fee provenance", async () =>
 });
 
 test("ProfitPage shows cash-lock warning, stale nudge, and FY export label", async () => {
+  const user = userEvent.setup();
   renderWithClient(<ProfitPage />);
 
   expect(await screen.findByText("Unsold stock cash lock")).toBeInTheDocument();
   expect(screen.getByText(/cash locked may be understated/i)).toBeInTheDocument();
   expect(screen.getByText("listed 90 days - reprice or relist?")).toBeInTheDocument();
+  await user.click(screen.getByRole("tab", { name: "Accountant export" }));
   expect(screen.getByText("Sale records for your accountant - not tax advice.")).toBeInTheDocument();
   expect(screen.getByRole("link", { name: /Download CSV/i })).toHaveAttribute(
     "href",
@@ -61,6 +64,15 @@ test("ProfitPage labels thin and loss-making buy-more groups without confidence 
   expect(screen.getByText("insufficient data (n = 2)")).toBeInTheDocument();
   expect(screen.getByText("loss-making - do not buy more")).toBeInTheDocument();
   expect(screen.queryByText(/confidence/i)).not.toBeInTheDocument();
+});
+
+test("a ledger read failure keeps all panels mounted and Charts accessible", async () => {
+  mocks.getProfitLedger.mockRejectedValue(new Error("Synthetic unavailable ledger"));
+  renderWithClient(<ProfitPage />);
+  expect(await screen.findByText(/The profit ledger needs/)).toBeInTheDocument();
+  await userEvent.click(screen.getByRole("tab", { name: "Charts & trends" }));
+  expect(screen.getByRole("region", { name: "Charts & trends" })).toBeVisible();
+  expect(screen.getAllByRole("tabpanel", { hidden: true })).toHaveLength(3);
 });
 
 function renderWithClient(ui: ReactElement) {

@@ -1,0 +1,490 @@
+{
+  "date": "2026-11-28",
+  "spec": "v1.1 Delivery1",
+  "baseline": "47ce6ca",
+  "apiData": "unchanged Phase0 owned-snapshots.json",
+  "protocol": "Phase0:320/390x844;root16/20;frozen replay;no submitted action",
+  "images": [
+    {
+      "path": "screenshots/hub--empty--320-normal.png",
+      "width": 320,
+      "height": 2087,
+      "sha256": "c2c5c71ae421fb9bb1df5d618d134dfe3e0dfcd33b6c9501321639de034bcce8"
+    },
+    {
+      "path": "screenshots/hub--empty--390-normal.png",
+      "width": 390,
+      "height": 1920,
+      "sha256": "395b7057cb774bbe376cd6da633193d72498920eb286857bcfdda0994bebd818"
+    },
+    {
+      "path": "screenshots/hub--typical--320-large.png",
+      "width": 320,
+      "height": 3705,
+      "sha256": "e9a0655e17456e9a0a6f76b1880f6ae9dd2eb256c8b6aebd7f9d3081fec21ccd"
+    },
+    {
+      "path": "screenshots/hub--typical--320-normal.png",
+      "width": 320,
+      "height": 3034,
+      "sha256": "eb82dec11b8462914275eeb19020eb29c357f84b52c4d147c0de3eaa1ef53375"
+    },
+    {
+      "path": "screenshots/hub--typical--390-large.png",
+      "width": 390,
+      "height": 3340,
+      "sha256": "d5c93a38608ceb71e72c5beeb62b44820480e551c0972965f96c3b01af2d9be9"
+    },
+    {
+      "path": "screenshots/hub--typical--390-normal.png",
+      "width": 390,
+      "height": 2801,
+      "sha256": "d3c09f37f81074cdc0a5f314216bd33f2e68e019f86ae74ae8b0d88c9140a23e"
+    },
+    {
+      "path": "screenshots/hub--urgent--320-normal.png",
+      "width": 320,
+      "height": 3470,
+      "sha256": "2ff99a7e0c7d354cc1f54851faa9e4ea5fc6decb40e3c864e7bbfa784348ad36"
+    },
+    {
+      "path": "screenshots/hub--urgent--390-normal.png",
+      "width": 390,
+      "height": 3237,
+      "sha256": "22ebbc79228faff4ef4696f1a2a9b7cfa67c0f78a299ad42a14cc86faca5199a"
+    },
+    {
+      "path": "screenshots/items--empty--320-normal.png",
+      "width": 320,
+      "height": 844,
+      "sha256": "797aef994f9b341830a635a5de2dbd765435d07665d85f99dd33d386cfbce529"
+    },
+    {
+      "path": "screenshots/items--empty--390-normal.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "809a2b66c6dc08e78b7234be51891153982428abe50335f66ec169e5d76589a9"
+    },
+    {
+      "path": "screenshots/items--typical--320-large.png",
+      "width": 320,
+      "height": 4962,
+      "sha256": "0bbef54de92d2c3726013b21ee9db03db09af79973330e32d740829936e4f695"
+    },
+    {
+      "path": "screenshots/items--typical--320-normal.png",
+      "width": 320,
+      "height": 4460,
+      "sha256": "f1044a14d7251ba977be1d3c0816dcce86ea0887638874ddf44aa3e387c07279"
+    },
+    {
+      "path": "screenshots/items--typical--390-large.png",
+      "width": 390,
+      "height": 5487,
+      "sha256": "ed5263f264121111a63c9dcf242e250062bdc59bc34457f7ef72374234ecded4"
+    },
+    {
+      "path": "screenshots/items--typical--390-normal.png",
+      "width": 390,
+      "height": 4985,
+      "sha256": "7b40d9a830a98270f3358032570bd9bc127ee2209a72439c4252389cf15cc2cc"
+    },
+    {
+      "path": "screenshots/profit--empty--320-normal.png",
+      "width": 320,
+      "height": 2886,
+      "sha256": "d5efb4572d8da1aac1229a42a18d11e1621c104d8c97fb6a65023d3962cb1368"
+    },
+    {
+      "path": "screenshots/profit--empty--390-normal.png",
+      "width": 390,
+      "height": 2726,
+      "sha256": "7eebad2e49f4fb32509cb361dd68e3f5dd27bfdb303a09ea189f9c9ff5abac07"
+    },
+    {
+      "path": "screenshots/profit--loss-unknown--320-normal.png",
+      "width": 320,
+      "height": 7817,
+      "sha256": "4194718b8ce13d8d788241eb3884983f49dc574e94ae95327738ae28301ea7ad"
+    },
+    {
+      "path": "screenshots/profit--loss-unknown--390-normal.png",
+      "width": 390,
+      "height": 7474,
+      "sha256": "f55ec75fec8573d818ccfaf7d784b5f1ce2732a9db3e9b8ce2b1fbb3ac5aff5a"
+    },
+    {
+      "path": "screenshots/profit--tab-accountant-export--320-large.png",
+      "width": 320,
+      "height": 1804,
+      "sha256": "74d348919cdf1e23787f2cd863df3b08a85b6280088d7a187603062b22d58213"
+    },
+    {
+      "path": "screenshots/profit--tab-accountant-export--320-normal.png",
+      "width": 320,
+      "height": 1353,
+      "sha256": "46928ba6db7486e5d6f0c46d3f2741dbdb30c5ef45c49c7c1ec5ee6e1eab7c69"
+    },
+    {
+      "path": "screenshots/profit--tab-accountant-export--390-large.png",
+      "width": 390,
+      "height": 1632,
+      "sha256": "7445ee7df9932c58a2cc7a95e1f6bf42038df2448dc8bc28a3546cbf3ee649bb"
+    },
+    {
+      "path": "screenshots/profit--tab-accountant-export--390-normal.png",
+      "width": 390,
+      "height": 1326,
+      "sha256": "2136756d087225d1e4f5ee63f92128bce669f33071150134d0f2095a328d742f"
+    },
+    {
+      "path": "screenshots/profit--tab-charts-trends--320-large.png",
+      "width": 320,
+      "height": 5915,
+      "sha256": "5011bd4af4ccf66665a2d486c1fba70ff30065e952acaccfe21a779a2e7a8848"
+    },
+    {
+      "path": "screenshots/profit--tab-charts-trends--320-normal.png",
+      "width": 320,
+      "height": 4753,
+      "sha256": "e44693283b15876503b52d2978d2e2dd05b039ab159c0eeb491e017b6682ecb2"
+    },
+    {
+      "path": "screenshots/profit--tab-charts-trends--390-large.png",
+      "width": 390,
+      "height": 5837,
+      "sha256": "8dc66aae1cf8b0a7a9fa33c213c5fa3c012f1d903b2e0ebbbaa1d3ed3f00994c"
+    },
+    {
+      "path": "screenshots/profit--tab-charts-trends--390-normal.png",
+      "width": 390,
+      "height": 4726,
+      "sha256": "e47c6d068f5857824a6e08085d8fe6eb18797da2111e1d8a76710574d8f845f2"
+    },
+    {
+      "path": "screenshots/profit--typical--320-large.png",
+      "width": 320,
+      "height": 9999,
+      "sha256": "44f51607fae392252b4d69c2b8a69b3c21393be3d623e89f9b1586a692652345"
+    },
+    {
+      "path": "screenshots/profit--typical--320-normal.png",
+      "width": 320,
+      "height": 7739,
+      "sha256": "09988c517160b3dade125c0901d8a0576cb16938233bfe606c42df9a981760db"
+    },
+    {
+      "path": "screenshots/profit--typical--390-large.png",
+      "width": 390,
+      "height": 9129,
+      "sha256": "1d70bf8275767fc25bfa4b4ae0e070fd73a58677fd379f092e799a56936b3d98"
+    },
+    {
+      "path": "screenshots/profit--typical--390-normal.png",
+      "width": 390,
+      "height": 7416,
+      "sha256": "68b8806c5298a1dced5122f94437a887ee21894570b9fe1e63d6e9b6fafe3cef"
+    },
+    {
+      "path": "screenshots/sales--empty--320-normal.png",
+      "width": 320,
+      "height": 844,
+      "sha256": "e2b69cbce9edea5786641371fdde0dc548348cc0261111661577970577676b3c"
+    },
+    {
+      "path": "screenshots/sales--empty--390-normal.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "23ed73e4f3a4ef58293d71f64e37f24bc1ccbacd9e1e1465a1791d50a66714c3"
+    },
+    {
+      "path": "screenshots/sales--typical--320-large.png",
+      "width": 320,
+      "height": 2466,
+      "sha256": "260ab3b706b3112368a270e201103048c30971aa0171ab56940496fec6f5daf8"
+    },
+    {
+      "path": "screenshots/sales--typical--320-normal.png",
+      "width": 320,
+      "height": 1813,
+      "sha256": "e1e20c431768310da1a88d77d0f4a9ab9d54cb945f15390e3cdfc61f7a1b43bd"
+    },
+    {
+      "path": "screenshots/sales--typical--390-large.png",
+      "width": 390,
+      "height": 2311,
+      "sha256": "8deab406c7be1d8f93ede8ffd4df1f3bc6736b4805436a9a24c43ca476377143"
+    },
+    {
+      "path": "screenshots/sales--typical--390-normal.png",
+      "width": 390,
+      "height": 1669,
+      "sha256": "d1ac766dd14206166c79123bc6ac7382e3768b0f232fbb7561dbd05d17e33a86"
+    },
+    {
+      "path": "screenshots/settings--defaults-expanded--320-normal.png",
+      "width": 320,
+      "height": 4213,
+      "sha256": "8a98ca371658e28db6e6917b8852f47bbc38d0b5ea273154e751073f20b0df2c"
+    },
+    {
+      "path": "screenshots/settings--defaults-expanded--390-normal.png",
+      "width": 390,
+      "height": 4015,
+      "sha256": "ada00d87dda7d487a82ee6c2ee82e7ba73d2b4136718be37e5a11585aee7eb8a"
+    },
+    {
+      "path": "screenshots/settings--disconnect-confirm--320-normal.png",
+      "width": 320,
+      "height": 1917,
+      "sha256": "4962a0809cabf1511bd5e971446fb8f92bbe16824c0ac3a59f8acbc681155397"
+    },
+    {
+      "path": "screenshots/settings--disconnect-confirm--390-normal.png",
+      "width": 390,
+      "height": 1840,
+      "sha256": "cac2e3283f97116d2aff554b760380855ad6d8a1cff96273feafa63a7567ee13"
+    },
+    {
+      "path": "screenshots/settings--disconnected--320-normal.png",
+      "width": 320,
+      "height": 2216,
+      "sha256": "6e5e5cb3e10b2ad81eb16f33be2ddbdcf0c3b2994e648873d3b1e6805f581470"
+    },
+    {
+      "path": "screenshots/settings--disconnected--390-normal.png",
+      "width": 390,
+      "height": 2139,
+      "sha256": "d87501d1ed12d1236435c8d7a3f28121790df90304fdf1f0fb423786a31c342a"
+    },
+    {
+      "path": "screenshots/settings--fee-calendar-editor--320-normal.png",
+      "width": 320,
+      "height": 3505,
+      "sha256": "0fd71b9633aa38b4ba1d16d574c8cac6f77590670aa59c02839883c1fd6e5824"
+    },
+    {
+      "path": "screenshots/settings--fee-calendar-editor--390-normal.png",
+      "width": 390,
+      "height": 3340,
+      "sha256": "ed7e627876667bbdcb73aced81e92cd52522bda89ad80d9ebd5a800f2eec2909"
+    },
+    {
+      "path": "screenshots/settings--fee-sample--320-normal.png",
+      "width": 320,
+      "height": 2533,
+      "sha256": "d936b498f67440a1c460b3b348753450fcfbef6516f72df0304b0d8066d50e1c"
+    },
+    {
+      "path": "screenshots/settings--fee-sample--390-normal.png",
+      "width": 390,
+      "height": 2394,
+      "sha256": "331cca50cef51f38897dc25c3f4e8f2f54126ce1e77fd0363fbb9074791cbb42"
+    },
+    {
+      "path": "screenshots/settings--tab-ai-provider--320-large.png",
+      "width": 320,
+      "height": 1862,
+      "sha256": "d04bdde268f520594730d19a635993666f7d8f991a58b5146318ae7ccbc6ac64"
+    },
+    {
+      "path": "screenshots/settings--tab-ai-provider--320-normal.png",
+      "width": 320,
+      "height": 1466,
+      "sha256": "230a99db8dca6e0e45116e5239ff0964202601ea1e45a2739d0713815696fc17"
+    },
+    {
+      "path": "screenshots/settings--tab-ai-provider--390-large.png",
+      "width": 390,
+      "height": 1814,
+      "sha256": "40fe30b21460cc85d85ac1dc689acc1f2ad4b2e98f2d3104072a320a14f859d9"
+    },
+    {
+      "path": "screenshots/settings--tab-ai-provider--390-normal.png",
+      "width": 390,
+      "height": 1446,
+      "sha256": "a4f89f98393499e2a247dbe570315203eebe85cd8ca58755035196511f45fb13"
+    },
+    {
+      "path": "screenshots/settings--tab-audit-log--320-large.png",
+      "width": 320,
+      "height": 12061,
+      "sha256": "28a7a465925c2329cb50a5abc9c5920cb30a76ccdcabe33d39bb955edf55e9ce"
+    },
+    {
+      "path": "screenshots/settings--tab-audit-log--320-normal.png",
+      "width": 320,
+      "height": 7860,
+      "sha256": "50f913cf412543094ec5d8d254cdd07ed264f0a938d6b47d928b1a33106f0253"
+    },
+    {
+      "path": "screenshots/settings--tab-audit-log--390-large.png",
+      "width": 390,
+      "height": 9784,
+      "sha256": "2ea3d22294a304a1dcf1ae11ecf0bb7fea36fe05d913939b78c15a7574bf196d"
+    },
+    {
+      "path": "screenshots/settings--tab-audit-log--390-normal.png",
+      "width": 390,
+      "height": 7814,
+      "sha256": "8f41b27b3daaa27116dd0d8b7a36fb9e1b9678e06ee3ce31084e753ec03ffd6d"
+    },
+    {
+      "path": "screenshots/settings--tab-connection-health--320-large.png",
+      "width": 320,
+      "height": 3654,
+      "sha256": "6442a9c3bd0f0b3a21f83b3ff1ae06bb40be3224e5cefddcf0594a50df44386f"
+    },
+    {
+      "path": "screenshots/settings--tab-connection-health--320-normal.png",
+      "width": 320,
+      "height": 3167,
+      "sha256": "2edb6aaf538902d79315a22eafc05b261619d781d1d2cf19fb4f9dd0cc1f8756"
+    },
+    {
+      "path": "screenshots/settings--tab-connection-health--390-large.png",
+      "width": 390,
+      "height": 3340,
+      "sha256": "1e8fe27bdc4616613ccb3628fb25c2d8911fd107438bc2c68763498542206ffa"
+    },
+    {
+      "path": "screenshots/settings--tab-connection-health--390-normal.png",
+      "width": 390,
+      "height": 3035,
+      "sha256": "6be39dd3bd669661cebffff063056212a107af15be801017b4e3d92b53f2a7ee"
+    },
+    {
+      "path": "screenshots/settings--tab-fees-profit-engine--320-large.png",
+      "width": 320,
+      "height": 2451,
+      "sha256": "ff683263d7446b0626e104fa4cf69673d6858c1baeb4d38f736611a3e4fe2d93"
+    },
+    {
+      "path": "screenshots/settings--tab-fees-profit-engine--320-normal.png",
+      "width": 320,
+      "height": 1997,
+      "sha256": "164c9686b62dd72caf0be684032e51d2cf52f75bf1521b52b6454ad1bd1d36cd"
+    },
+    {
+      "path": "screenshots/settings--tab-fees-profit-engine--390-large.png",
+      "width": 390,
+      "height": 2395,
+      "sha256": "377cc19e0928e8309cf194bd059c18db63c6e8e7f4e537b114b8c8d7f247cb3f"
+    },
+    {
+      "path": "screenshots/settings--tab-fees-profit-engine--390-normal.png",
+      "width": 390,
+      "height": 1858,
+      "sha256": "ecfc175ff96a1addf65e65704b51084d1e2b7246c473a30ee002a32c13989f4b"
+    },
+    {
+      "path": "screenshots/settings--tab-listing-defaults--320-large.png",
+      "width": 320,
+      "height": 1536,
+      "sha256": "5b145ac4a15e5135dff8cbe60975d35148a09af1e01a6b31fefc76749017cc13"
+    },
+    {
+      "path": "screenshots/settings--tab-listing-defaults--320-normal.png",
+      "width": 320,
+      "height": 1256,
+      "sha256": "8e3ec4dd137ad71f5486639fc72c8047337ef979e34081efcf6b5032ea689580"
+    },
+    {
+      "path": "screenshots/settings--tab-listing-defaults--390-large.png",
+      "width": 390,
+      "height": 1459,
+      "sha256": "7a09ce034aeb3dde475a68b88d1b9043e24198717bcff109336fa2924144fd1a"
+    },
+    {
+      "path": "screenshots/settings--tab-listing-defaults--390-normal.png",
+      "width": 390,
+      "height": 1256,
+      "sha256": "f1aa50ec1198e7ec244c7b022623c0ce224395bde4dcb95f25348cfa2f016bb9"
+    },
+    {
+      "path": "screenshots/settings--tab-order-triage--320-large.png",
+      "width": 320,
+      "height": 1144,
+      "sha256": "724daf8b286a7ca721660a9503931615d60d08ae90c9c2abade2361c2d656d7c"
+    },
+    {
+      "path": "screenshots/settings--tab-order-triage--320-normal.png",
+      "width": 320,
+      "height": 885,
+      "sha256": "541e43760aec5e9ed5615a2c5deeec36e1ed1406a21b0eed5606f0fed6a62394"
+    },
+    {
+      "path": "screenshots/settings--tab-order-triage--390-large.png",
+      "width": 390,
+      "height": 1088,
+      "sha256": "00e6d5e39887c33d1f97627a2ae32298ecda33b869a4d7b62565a8f9be44a76f"
+    },
+    {
+      "path": "screenshots/settings--tab-order-triage--390-normal.png",
+      "width": 390,
+      "height": 860,
+      "sha256": "7372a87af15c6f4790447b654285e5f3a5d81992bd41a2279eab70c1d5597900"
+    },
+    {
+      "path": "screenshots/settings--tab-publishing-recovery--320-large.png",
+      "width": 320,
+      "height": 844,
+      "sha256": "b162d6cb0f246d2f216d7981166420b12bb7398e278538a48be8f7d818508fc1"
+    },
+    {
+      "path": "screenshots/settings--tab-publishing-recovery--320-normal.png",
+      "width": 320,
+      "height": 844,
+      "sha256": "d2db922c7fa86ded34a8fb7fc77f60caad3530b79f68d2db28a808823e186987"
+    },
+    {
+      "path": "screenshots/settings--tab-publishing-recovery--390-large.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "0ce975ca69122295bcc8998354af8f0a373feaef2595b970b6930c97e0210a69"
+    },
+    {
+      "path": "screenshots/settings--tab-publishing-recovery--390-normal.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "af771ab168ba350c26b2c03e56bf5191db891c63c4ced52618c62b3894c2cfe8"
+    },
+    {
+      "path": "screenshots/settings--typical--320-large.png",
+      "width": 320,
+      "height": 2501,
+      "sha256": "54ff8fcee7a260e6d8212563b2b9bc137c8495b281eeb4ea4809215e03717ae1"
+    },
+    {
+      "path": "screenshots/settings--typical--320-normal.png",
+      "width": 320,
+      "height": 1917,
+      "sha256": "840f4449a1cb5d91019dd9ad40ebf11abe16c4b36d38aa1a20eff6e5e3587e58"
+    },
+    {
+      "path": "screenshots/settings--typical--390-large.png",
+      "width": 390,
+      "height": 2399,
+      "sha256": "105f5aa9ce2f6fb7a7e9314085298bac1a25147e42124f8d335d9b6571e2c481"
+    },
+    {
+      "path": "screenshots/settings--typical--390-normal.png",
+      "width": 390,
+      "height": 1840,
+      "sha256": "7308d1860faa6ae1d43c5f2aeaf05d3f195b96ce685690e27691dd6cbfb82dc9"
+    },
+    {
+      "path": "screenshots/settings--urgent--320-normal.png",
+      "width": 320,
+      "height": 2389,
+      "sha256": "ab492633c61946d770f57177be080ada87cb0e7b5634116064cad7000c78beaa"
+    },
+    {
+      "path": "screenshots/settings--urgent--390-normal.png",
+      "width": 390,
+      "height": 2285,
+      "sha256": "711c52b143fbf3955d5cb2a240e05c61a87244a5cd25d557f4be94f879f4497f"
+    }
+  ],
+  "auditDriverSha256": "972fef2a4fe161ec4805eded558b327fe388d7f4d7d04a53ca110e451e95bdfe"
+}

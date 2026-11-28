@@ -39,9 +39,14 @@ import { ListingDefaultsPanel } from "../../components/ListingDefaultsPanel";
 import { PublishHealthPanel } from "../../components/PublishHealthPanel";
 import { EbayConnectionHealth } from "../../components/EbayConnectionHealth";
 import { FeeEnginePanel } from "../../components/FeeEnginePanel";
+import { Link } from "react-router-dom";
+import { getPublishHealth } from "../../api/listingWorkflow";
+import { MenuPageHeader, MenuTabs, MenuTabPanel, settingsTabs, useMenuTabs } from "../../components/MenuPage";
 
 export function EbaySettings() {
   const queryClient = useQueryClient();
+  const tabs = useMenuTabs(settingsTabs);
+  const recovery = useQuery({ queryKey: ["publish-health"], queryFn: getPublishHealth });
   const [consentUrl, setConsentUrl] = useState("");
   const [pastedUrl, setPastedUrl] = useState("");
   const [auditPrefix, setAuditPrefix] = useState("ebay.");
@@ -178,24 +183,18 @@ export function EbaySettings() {
     }
   });
 
-  return (
+return (
     <div className="settings-page mx-auto w-full max-w-7xl p-4 sm:p-6 lg:p-8">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="page-title">Settings</h1>
-          <p className="mt-1 text-sm text-slate-500">eBay and AI provider connections</p>
-        </div>
-        <EnvironmentBadge status={status.data} />
-      </div>
-
+      <MenuPageHeader title="Settings" purpose="Connections, listing defaults, fees and account history."><EnvironmentBadge status={status.data} /></MenuPageHeader>
       {status.isLoading ? <div className="mt-5"><EmptyState title="Loading eBay settings" /></div> : null}
       {status.error ? <div className="mt-5"><AuthRequiredState detail="Settings need a Magpie session. Open the admin login, sign in, then return to Settings." /></div> : null}
-
-      <div className="mt-5 grid gap-4 xl:grid-cols-[minmax(0,1fr)_360px]">
-        <div className="space-y-4">
-          <EbayConnectionHealth />
-          <div id="ebay-connect" />
-          <EbayConnectPanel
+      <div className="menu-urgent" aria-label="Settings attention">
+        {status.data && (!status.data.connected || status.data.requires_reconsent) ? <p role="status">{!status.data.connected ? "eBay is disconnected." : "eBay authorisation needs attention."} <Link className="row-link" to="#ebay-connect">Open eBay connection</Link></p> : null}
+        {Boolean(recovery.data?.drafts.length) ? <p role="status">{recovery.data!.drafts.length} publish result(s) need checking. Do not retry publishing. <Link className="row-link" to="#publishing-recovery">Open publishing recovery</Link></p> : null}
+        {Boolean(duplicates.data?.results.length) ? <p role="status">{duplicates.data!.results.length} duplicate order(s) need a decision. <Link className="row-link" to="#order-triage">Review duplicate orders</Link></p> : null}
+      </div>
+      <MenuTabs id="Settings" tabs={settingsTabs} active={tabs.active} onSelect={tabs.select} />
+      <MenuTabPanel page="Settings" tab="ebay-connection" active={tabs.active}><div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_360px]"><div className="space-y-4"><div id="ebay-connect" /><EbayConnectPanel
             completeError={errorText(completeMutation.error)}
             completePending={completeMutation.isPending}
             consentUrl={consentUrl}
@@ -205,16 +204,40 @@ export function EbaySettings() {
             pastedUrl={pastedUrl}
             startError={errorText(startMutation.error)}
             startPending={startMutation.isPending}
-          />
-          <PolicyReadinessCard
+          /><PolicyReadinessCard
             onRefresh={() => policyMutation.mutate()}
             pending={policyMutation.isPending}
             status={status.data}
             error={errorText(policyMutation.error)}
-          />
-          <ListingDefaultsPanel />
-          <PublishHealthPanel />
-          <AIProviderPanel
+          /></div><aside className="space-y-4"><EbayStatusCard status={status.data} /><section className="rounded border border-slate-800 bg-slate-950/40 p-4">
+            <div className="flex items-center gap-2">
+              <Unplug className="h-4 w-4 text-rose-200" aria-hidden="true" />
+              <h2 className="section-title">Disconnect</h2>
+            </div>
+            <p className="mt-2 text-sm text-slate-400">Remove the stored credential for this environment.</p>
+            <button
+              className="btn-danger mt-4 w-full gap-2"
+              disabled={!status.data?.connected || disconnectMutation.isPending}
+              onClick={() => setDisconnectOpen(true)}
+              type="button"
+            >
+              <Unplug className="h-4 w-4" aria-hidden="true" />
+              Disconnect
+            </button>
+            {errorText(disconnectMutation.error) ? <p className="mt-2 text-sm text-rose-200">{errorText(disconnectMutation.error)}</p> : null}
+          </section></aside></div></MenuTabPanel>
+      <MenuTabPanel page="Settings" tab="connection-health" active={tabs.active}><EbayConnectionHealth /></MenuTabPanel>
+      <MenuTabPanel page="Settings" tab="listing-defaults" active={tabs.active}><ListingDefaultsPanel /></MenuTabPanel>
+      <MenuTabPanel page="Settings" tab="publishing-recovery" active={tabs.active}><PublishHealthPanel /></MenuTabPanel>
+      <MenuTabPanel page="Settings" tab="fees-profit" active={tabs.active}><FeeEnginePanel /><ProfitSettingsPanel
+            error={errorText(profitSettings.error) || errorText(profitSettingsMutation.error)}
+            form={profitSettingsForm}
+            loading={profitSettings.isLoading}
+            onChange={setProfitSettingsForm}
+            onSave={() => profitSettingsMutation.mutate()}
+            pending={profitSettingsMutation.isPending}
+          /></MenuTabPanel>
+      <MenuTabPanel page="Settings" tab="ai-provider" active={tabs.active}><AIProviderPanel
             apiKey={aiApiKey}
             configureError={errorText(aiConfigureMutation.error)}
             configured={Boolean(aiStatus.data?.configured)}
@@ -232,17 +255,8 @@ export function EbaySettings() {
             provider={aiProvider}
             status={aiStatus.data}
             statusError={errorText(aiStatus.error)}
-          />
-          <FeeEnginePanel />
-          <ProfitSettingsPanel
-            error={errorText(profitSettings.error) || errorText(profitSettingsMutation.error)}
-            form={profitSettingsForm}
-            loading={profitSettings.isLoading}
-            onChange={setProfitSettingsForm}
-            onSave={() => profitSettingsMutation.mutate()}
-            pending={profitSettingsMutation.isPending}
-          />
-          <OrderSyncPanel
+          /></MenuTabPanel>
+      <MenuTabPanel page="Settings" tab="order-triage" active={tabs.active}><OrderSyncPanel
             duplicateRows={duplicates.data?.results ?? []}
             duplicatesLoading={duplicates.isLoading}
             duplicatePending={resolveDuplicateMutation.isPending}
@@ -258,37 +272,13 @@ export function EbaySettings() {
             stagingRows={staging.data?.results ?? []}
             stagingPending={resolveStagingMutation.isPending}
             status={status.data}
-          />
-          <AuditLogTable
+          /></MenuTabPanel>
+      <MenuTabPanel page="Settings" tab="audit-log" active={tabs.active}><AuditLogTable
             entries={audit.data?.results ?? []}
             filter={auditPrefix}
             loading={audit.isLoading}
             onFilterChange={setAuditPrefix}
-          />
-        </div>
-
-        <aside className="space-y-4">
-          <EbayStatusCard status={status.data} />
-          <section className="rounded border border-slate-800 bg-slate-950/40 p-4">
-            <div className="flex items-center gap-2">
-              <Unplug className="h-4 w-4 text-rose-200" aria-hidden="true" />
-              <h2 className="section-title">Disconnect</h2>
-            </div>
-            <p className="mt-2 text-sm text-slate-400">Remove the stored credential for this environment.</p>
-            <button
-              className="btn-danger mt-4 w-full gap-2"
-              disabled={!status.data?.connected || disconnectMutation.isPending}
-              onClick={() => setDisconnectOpen(true)}
-              type="button"
-            >
-              <Unplug className="h-4 w-4" aria-hidden="true" />
-              Disconnect
-            </button>
-            {errorText(disconnectMutation.error) ? <p className="mt-2 text-sm text-rose-200">{errorText(disconnectMutation.error)}</p> : null}
-          </section>
-        </aside>
-      </div>
-
+          /></MenuTabPanel>
       <ConfirmDialog
         open={disconnectOpen}
         title="Disconnect eBay?"
@@ -297,7 +287,7 @@ export function EbaySettings() {
         onCancel={() => setDisconnectOpen(false)}
         onConfirm={() => disconnectMutation.mutate()}
       />
-      <ConfirmDialog
+<ConfirmDialog
         open={aiDisconnectOpen}
         title="Disconnect AI provider?"
         detail="This deletes the encrypted AI key. Staged suggestions, usage records, and audit history remain."

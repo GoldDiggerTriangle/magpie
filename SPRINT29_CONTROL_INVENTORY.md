@@ -338,3 +338,186 @@ Current path syntax is route -> existing section/component -> labelled control. 
 - Hub quantity controls are conditional on recorded allocation/verification. Legacy listings remain read-only with Allocation not recorded. Shared full health controls are Settings-only, while the hub uses compact health; source code inclusion is not evidence of a hidden hub command.
 - Native details preserve mounted children. Category default editors are conditionally unmounted; fee-revision and comparable-capture buffers are local. Their state findings and proposals are separate from reachability.
 - All repeated row IDs, dynamic URLs, query filters, empty-state action links, mobile/desktop variants and conditional guards are retained in the raw source/DOM inventories. This audit does not make a DOM-only CI claim or retire anything.
+
+
+## Delivery 1 Implemented Homes And CI Gate (2026-11-28)
+
+Spec v1.1 section8 supersedes the proposals above for five screens only. All original256 rows above are retained; the other96 rows on Listings, Lots, Lot detail, Buy, Orders and Add have unchanged source/handlers/routes, enforced by source digests in `frontend/e2e/sprint29.unchanged.json`. Sprint26 inventory and behavioural gate are byte-unchanged. This is not a claim that256 sites are unique capabilities.
+
+`frontend/e2e/sprint29.inventory.spec.ts` maps **all160 original five-screen sites** to enabled rendered controls/forms and link destinations across mobile/desktop and conditional scenarios. Test-only AST aliases join composite/native and shared sites; counts fail if a site disappears. [Raw coverage](docs/evidence/sprint29/delivery1/inventory-coverage.json). Existing behavioural suites remain, with Sprint28 export/chart assertions reached through their tabs. Specific navigation, dirty-buffer, URL, Home task and tab-action assertions are in `sprint29.spec.ts` and the unchanged item-page gates.
+
+**Qualification:** shared full health controls now have Settings -> Connection health as their full home, with compact hub/global summaries linking there. The original source inventory also included editor-only readiness/field diagnostics in its Settings dependency graph; these remain item -> List on eBay -> editor -> readiness/jump controls, not invented Settings controls. A test-only supplemental editor fixture verifies them; the unchanged Sprint26 gate verifies the real item/editor entry. Conditions and confirmations are retained; no controls are retired.
+
+| Original ID | Control / Form | Current Rendered Home / Tap Path | Destination / Availability |
+|---|---|---|---|
+| S29-ITEMS-001 | input: Search | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-ITEMS-002 | select: Status filter | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-ITEMS-003 | select: Condition filter | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-ITEMS-004 | CategorySelect: Category picker (all registry options) | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-ITEMS-005 | button: Previous | Items / page 2 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-ITEMS-006 | button: Next | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-ITEMS-007 | Link: Dynamic row/empty-state/connection link (destination below) | Items / page 1 | /inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83 |
+| S29-ITEMS-008 | select: Category picker (all registry options) | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SALES-001 | Link: Dynamic row/empty-state/connection link (destination below) | Sales / 1440px | /inventory/ac7a39b2-306a-47f4-8a26-21f03d2dc2c8 |
+| S29-SALES-002 | Link: Dynamic row/empty-state/connection link (destination below) | Sales / 390px | /inventory/ac7a39b2-306a-47f4-8a26-21f03d2dc2c8 |
+| S29-PROFIT-001 | select: Profit period | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-002 | input: Stale after | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-003 | select: Financial year | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-004 | a: Download CSV | Profit / Accountant export | /api/profit/ledger.csv?stale_days=90&fy=2025-2026 |
+| S29-PROFIT-005 | Link: Dynamic row/empty-state/connection link (destination below) | Profit / Ledger / fee adjustment | /inventory/ac7a39b2-306a-47f4-8a26-21f03d2dc2c8 |
+| S29-PROFIT-006 | Link: Dynamic row/empty-state/connection link (destination below) | Profit / Ledger / fee adjustment | /inventory/8bd64283-d61a-4715-81f7-6a262bb3f3dd |
+| S29-PROFIT-007 | select: Range | Profit / Charts / custom dates | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-008 | input: Start | Profit / Charts / custom dates | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-009 | input: End | Profit / Charts / custom dates | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-010 | select: Category | Profit / Charts / custom dates | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-011 | select: Channel | Profit / Charts / custom dates | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-012 | select: Unknown cost | Profit / Charts / custom dates | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-013 | Link: Dynamic row/empty-state/connection link (destination below) | Profit / Charts / custom dates | /inventory/941be304-8218-46d3-b26c-64de492d7207 |
+| S29-PROFIT-014 | Link: Dynamic row/empty-state/connection link (destination below) | Profit / Charts / custom dates | /ebay/orders |
+| S29-PROFIT-015 | summary: Record fee adjustment | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-016 | form: Form submission group (see action family table) | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-017 | input: Signed fee change | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-018 | textarea: Reason / evidence source | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-PROFIT-019 | button: Confirm audited adjustment | Profit / Ledger / fee adjustment | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-001 | button: Retry | Hub / unavailable owned records / retry | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-002 | Link: eBay settings | Hub / recorded allocation / explicit quantity review | /settings/ebay |
+| S29-HUB-003 | Link: Dynamic row/empty-state/connection link (destination below) | Hub / recorded allocation / explicit quantity review | /settings/ebay#ebay-connect |
+| S29-HUB-004 | Link: - | Hub / recorded allocation / explicit quantity review | /inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83?draft=fixture-unknown#listings-channels |
+| S29-HUB-005 | button: Reconcile | Hub / recorded allocation / explicit quantity review | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-006 | Link: - | Hub / recorded allocation / explicit quantity review | /inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83?draft=af013dd9-0611-431c-be4a-223c44ec4e06#listings-channels |
+| S29-HUB-007 | a: View on eBay | Hub / recorded allocation / explicit quantity review | https://www.ebay.com.au/itm/128199443689 |
+| S29-HUB-008 | Link: Open channel listings board | Hub / recorded allocation / explicit quantity review | /listings |
+| S29-HUB-009 | Link: Open eBay orders | Hub / recorded allocation / explicit quantity review | /ebay/orders |
+| S29-HUB-010 | summary: Published and archived draft history | Hub / recorded allocation / explicit quantity review | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-011 | Link: - ( ) | Hub / history | /inventory/4ab42c61-d9cb-428c-81bc-92278ad30f83?draft=af013dd9-0611-431c-be4a-223c44ec4e06#listings-channels |
+| S29-HUB-012 | button: Go to | Item -> List on eBay -> editor -> readiness / field diagnostic (shared source; supplemental fixture) | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-013 | summary: Sanitised diagnostics | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-014 | textarea: Sanitised diagnostic text | Settings / health / scopes and diagnostics expanded | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-015 | button: Copy sanitised diagnostics | Settings / health / scopes and diagnostics expanded | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-016 | a: Dynamic row/empty-state/connection link (destination below) | Items / page 1 | /settings/ebay#connection-health |
+| S29-HUB-017 | a: Open connection health and checks | Hub / recorded allocation / explicit quantity review | /settings/ebay#connection-health |
+| S29-HUB-018 | button: Check connection / check eBay quantity (explicit action) | Settings / Connection health | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-019 | a: Reconnect eBay | Settings / Connection health | /settings/ebay#ebay-connect |
+| S29-HUB-020 | summary: Requested / required scopes (not proof of grant) | Settings / Connection health | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-021 | Link: Resolve unlinked orders before increasing quantity | Hub / recorded allocation / explicit quantity review | /ebay/orders |
+| S29-HUB-022 | Link: Open take-down checklist | Hub / zero stock take-down link | /listings |
+| S29-HUB-023 | button: Check connection / check eBay quantity (explicit action) | Hub / recorded allocation / explicit quantity review | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-024 | input: Intended eBay quantity | Hub / recorded allocation / explicit quantity review | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-025 | input: Confirm this exact quantity change | Hub / recorded allocation / explicit quantity review | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-HUB-026 | button: Update quantity on eBay | Hub / recorded allocation / explicit quantity review | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-001 | button: Disconnect | Settings / connection / mocked consent | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-002 | form: Form submission group (see action family table) | Settings / AI provider | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-003 | select: Provider | Settings / AI provider | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-004 | input: Model | Settings / AI provider | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-005 | input: Monthly cap USD | Settings / AI provider | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-006 | input: {configured ? "Configured; paste a new key to replace" : "Paste API key"} | Settings / AI provider | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-007 | button: Save AI | Settings / AI provider | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-008 | button: Disconnect AI | Settings / AI provider | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-009 | form: Form submission group (see action family table) | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-010 | select: Seller mode | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-011 | input: Legacy Pro percentage (unverified history) | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-012 | input: Manual FVF % | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-013 | input: Manual fixed fee | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-014 | input: Default flat profit | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-015 | input: Default ROI % | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-016 | select: Default ROI basis | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-017 | input: Maybe band % | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-018 | button: Save profit settings | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-019 | button: Sync eBay Orders | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-020 | button: Link (dynamic label; source and sampled DOM identify instance) | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-021 | button: Quick-create | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-022 | button: Mark external | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-023 | input: Item ID | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-024 | input: Quick title | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-025 | input: Cost basis | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-026 | button: Link (dynamic label; source and sampled DOM identify instance) | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-027 | button: Dismiss | Settings / Order triage | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-028 | button: Connect | Settings / connection / mocked consent | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-029 | a: Open | Settings / connection / mocked consent | /fixture-consent |
+| S29-SETTINGS-030 | textarea: https://... | Settings / connection / mocked consent | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-031 | button: Complete | Settings / connection / mocked consent | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-032 | button: Refresh | Settings / connection / mocked consent | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-033 | input: Action prefix | Settings / Audit log | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-034 | button: Go to | Item -> List on eBay -> editor -> readiness / field diagnostic (shared source; supplemental fixture) | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-035 | summary: Sanitised diagnostics | Items / page 1 | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-036 | textarea: Sanitised diagnostic text | Settings / health / scopes and diagnostics expanded | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-037 | button: Copy sanitised diagnostics | Settings / health / scopes and diagnostics expanded | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-038 | a: Dynamic row/empty-state/connection link (destination below) | Items / page 1 | /settings/ebay#connection-health |
+| S29-SETTINGS-039 | a: Open connection health and checks | Hub / recorded allocation / explicit quantity review | /settings/ebay#connection-health |
+| S29-SETTINGS-040 | button: Check connection / check eBay quantity (explicit action) | Settings / Connection health | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-041 | a: Reconnect eBay | Settings / Connection health | /settings/ebay#ebay-connect |
+| S29-SETTINGS-042 | summary: Requested / required scopes (not proof of grant) | Settings / Connection health | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-043 | button: Review/save or clear category defaults (label/reset props) | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-044 | button: Confirm defaults changes | Settings / defaults / mocked preview / confirm and cancel | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-045 | button: Cancel | Settings / defaults / mocked preview / confirm and cancel | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-046 | button: Expand/collapse category defaults | Settings / Listing defaults | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-047 | select: Default format | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-048 | summary: Where these choices came from | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-049 | button: Refresh from eBay | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-050 | input: e.g. gold nugget | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-051 | button: Search eBay | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-052 | button: Browse categories | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-053 | button: Choose category suggestion (name, ID and path) | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-054 | summary: Category ID and manual entry | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-055 | input: Chosen eBay category ID | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-056 | button: Confirm | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-057 | select: eBay condition | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-058 | select: Duration | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-059 | select: {kind === "fulfillment" ? "Postage" : kind === "return" ? "Return" : "Payment"} policy | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-060 | select: Merchant location | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-061 | summary: Use another existing location key | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-062 | input: Existing merchant location key | Settings / defaults / all pickers and manual choices | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-063 | button: Go to field | Item -> List on eBay -> editor -> readiness / field diagnostic (shared source; supplemental fixture) | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-064 | summary: Passed checks ( ) | Item -> List on eBay -> editor -> readiness / field diagnostic (shared source; supplemental fixture) | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-065 | button: Reconcile offer | Settings / interrupted publish / explicit reconcile | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-066 | button: Create revised calendar / enter periods and rates | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-067 | form: Create revised calendar / enter periods and rates | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-068 | input: Version label | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-069 | textarea: Source / provenance | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-070 | input: Source link | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-071 | select: Plan | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-072 | input: Effective from | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-073 | input: End date (exclusive, optional) | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-074 | input: Fixed fee per order | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-075 | input: International fee % | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-076 | input: Period source / date confirmation | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-077 | select: Tier | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-078 | input: Tier-rate fields: FVF%, threshold, above-threshold% (mapped family) | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-079 | button: {`Remove rate ${j + 1} from period ${i + 1}`} | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-080 | button: Add tier | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-081 | button: Remove period | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-082 | button: Add period | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-083 | button: Review new version | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-084 | button: Cancel | Settings / fee revision / copied periods and rate fields | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-085 | button: Save confirmed version | Settings / fee revision / immutable confirmation | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-086 | summary: Legacy schedules - unverified history | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-087 | summary: Immutable version history | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-088 | summary: Version / | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-089 | a: Source | Settings / fee histories and sample | /fixture-source |
+| S29-SETTINGS-090 | summary: Check a what-if profit figure | Settings / Fees & profit engine | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-091 | form: Form submission group (see action family table) | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-092 | input: Sale date | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-093 | select: Category | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-094 | input: Seller-receives item price | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-095 | input: All-in direct costs | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-096 | input: Buyer-paid postage | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-097 | input: Delivery country (ISO code) | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-098 | button: Calculate what-if | Settings / fee histories and sample | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-099 | button: eBay AU (reset breadcrumb) | Settings / category browse / starts | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-100 | button: Category breadcrumb ancestor (each) | Settings / category browse / leaf and breadcrumb | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-101 | button: Browse starter/search ancestor (each) | Settings / category browse / starts | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-102 | input: Browse from category ID | Settings / category browse / starts | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-103 | button: Open branch | Settings / category browse / starts | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-104 | button: Select current leaf category | Settings / category browse / leaf and breadcrumb | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+| S29-SETTINGS-105 | button: Select leaf / Open child branch (each) | Settings / category browse / leaf and breadcrumb | Existing field/disclosure/explicit guarded handler; enabled in named scenario |
+
+### New Navigation Controls
+
+| New Control Family | Current Home / Destination | Gate |
+|---|---|---|
+| Ledger / Charts & trends / Accountant export (3 tabs) | `/profit?tab=ledger`, `charts`, `export`; other query filters preserved | Selected tab, mounted panels, independent export and dirty adjustment assertions |
+| Eight named Settings tabs | `/settings/ebay?tab=<section>`; section IDs match labels in spec8 | All eight selected/URL destinations; all panels mounted and dirty buffers retained |
+| Left/right section arrows on both tab bars | Horizontal section-strip movement only; selected long label visible at320/390 normal/larger | Geometry plus explicit arrow movement; no action call |
+| Three Settings urgent links | `#ebay-connect`, `#publishing-recovery`, `#order-triage` above tabs | Click -> correct selected section; no action call |
+
+Opening any tab only changes navigation/visibility and reads already-owned records. It does not check connection, refresh provider metadata, sync, reconcile, dismiss, publish or save. Existing explicit actions and confirmations are unchanged. Secret inputs remain blank/write-only. Route-away/refresh and defaults-close policies remain Sprint30 work, not fixed by mounted tabs.

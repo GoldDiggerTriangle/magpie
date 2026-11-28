@@ -1,6 +1,6 @@
-# Sprint 29 kickoff (v1.0): Consistent, decluttered menu pages
+# Sprint 29 kickoff (v1.1): Consistent, decluttered menu pages
 
-**To Codex. Reasoning: High.** The controlling document is `SPRINT_29_SPEC.md` **v1.0 (LOCKED 2026-11-28, D-148)**. Read it in full. **Only Phase 0 is authorised now.**
+**To Codex. Reasoning: High.** The controlling document is `SPRINT_29_SPEC.md` **v1.1 (LOCKED 2026-11-28, D-148)**. Read it in full. **v1.1: Phase 0 reviewed; Delivery 1 authorised (spec §8): the shared pattern plus Items, Sales, eBay hub, and Profit and Settings as named tabs with all panels mounted. Delivery 2 is Sprint 30.**
 
 ## What it is
 One consistent, phone-first pass over the eleven remaining screens (Items, Sales, Profit, Listings, Lots and Lot detail, Buy calculator, eBay hub and Orders, Add, Settings), against clutter and too much scrolling, with a shared page pattern.

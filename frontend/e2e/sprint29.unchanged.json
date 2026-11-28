@@ -1,0 +1,16 @@
+{
+  "SPRINT26_CONTROL_INVENTORY.md": "77248aee732796d058c7c15e7511cacbdce5ee53504db2b395d66844c568a4cc",
+  "frontend/e2e/sprint26.spec.ts": "e10aab382d7603a52917c7403dfa0c1ea29231ed8b08a8ee51bcc197e63dbff8",
+  "frontend/src/components/CategorySelect.tsx": "9b301a52fe67c38a8d75ca3e2a0d4136e58284281befa87b9153f717a52c201c",
+  "frontend/src/components/DescriptorEvidencePanel.tsx": "f49c8b8ef30e276ccad59e3007c8451ec64064dbd414bff79173bc581adc5945",
+  "frontend/src/components/LocationSelect.tsx": "6379bdafd123dc541f5dd28ceddec28dd3581c05622a7a47789b630c2f726e63",
+  "frontend/src/components/PhotoUploader.tsx": "8bf0bfd0c8bfaaa6e7824764d1e79ad78ceacdd0ec5dfc8633c1b43a5dee52cb",
+  "frontend/src/components/SchemaFieldsForm.tsx": "4de842dd1ba1a10049eca7c4cd676e06966d7da9d2674737f0a3e30c1e535cfc",
+  "frontend/src/features/capture/AddItem.tsx": "a5c8aa38e68a62ef883c2200bcbe333242d9fb99a91cd0bfd418bbb26f8434cf",
+  "frontend/src/features/ebay/EbayOrders.tsx": "de145cece33711c74b76d450200fd67039dfe7bd16354e18c910a801c54c49c3",
+  "frontend/src/features/inventory/ItemDetail.reachability.test.tsx": "cce11a11c589ecb3e587d2cb9ac5c17fbfe9040c1a89698b83b0e9e954652cfb",
+  "frontend/src/features/inventory/reachabilityInventory.test.ts": "97ccf586d79182df33550da8835da82fc1ad267c4c40900ab03eb7bfee5ce11f",
+  "frontend/src/features/listings/ChannelListingsPage.tsx": "87e0a534c6cc5fbdf7cd0463d374d2d6db270cc974d5fb138538e44405547ad5",
+  "frontend/src/features/profit/BuyCalculator.tsx": "7b5e750baf5dcf319244cadc8599ef9d9ab3d84df10d484afa4fd46867fc1b77",
+  "frontend/src/features/profit/LotsPage.tsx": "fc4ebbfe7d3561604a3b00593cbc9a2827a43ef7694d3bcb66189c77339e99a5"
+}

@@ -4,8 +4,8 @@ Regan supplied the current Markdown documents in `C:\Users\Regan\Downloads\files
 
 | Canonical File | Version / Header | Source File |
 | --- | --- | --- |
-| `SPRINT_29_SPEC.md` | v1.0 LOCKED: Consistent, decluttered menu pages (phone-first) | `C:\Users\Regan\Downloads\SPRINT_29_SPEC.md` |
-| `SPRINT_29_KICKOFF.md` | v1.0: Consistent, decluttered menu pages | `C:\Users\Regan\Downloads\SPRINT_29_KICKOFF.md` |
+| `SPRINT_29_SPEC.md` | v1.1 LOCKED: Consistent, decluttered menu pages - Delivery 1 | `C:\Users\Regan\Downloads\SPRINT_29_SPEC (1).md` |
+| `SPRINT_29_KICKOFF.md` | v1.1: Consistent, decluttered menu pages | `C:\Users\Regan\Downloads\SPRINT_29_KICKOFF (1).md` |
 | `SPRINT_28_SPEC.md` | v1.0 LOCKED: Home - quick stats and quick buttons (phone-first) | `C:\Users\Regan\Downloads\SPRINT_28_SPEC.md` |
 | `SPRINT_28_KICKOFF.md` | v1.0: Home - quick stats and quick buttons | `C:\Users\Regan\Downloads\SPRINT_28_KICKOFF.md` |
 | `SPRINT_27_SPEC.md` | v1.0 LOCKED: Small fixes - sold-out draft guard and keyboard-aware nav | `C:\Users\Regan\Downloads\SPRINT_27_SPEC.md` |
@@ -16,6 +16,8 @@ Regan supplied the current Markdown documents in `C:\Users\Regan\Downloads\files
 | `SPRINT_26_KICKOFF.md` | v1.1: Item page - tabs and decluttering (phone-first) | `C:\Users\Regan\Downloads\SPRINT_26_KICKOFF.md` |
 
 The Sprint 29 v1.0 spec/kickoff were supplied on 2026-11-28, checked for known secrets and credential patterns, and copied byte-for-byte from Downloads. They authorise Phase 0 only: audit all eleven remaining menu screens, then stop for Regan's review and the delivery-risk decision (D-148).
+
+The newer Sprint 29 v1.1 copies (Downloads names ending in `(1)`) replace v1.0 byte-for-byte after the Phase 0 review on 2026-11-28. Section 8 authorises Delivery 1 on five screens, with all Profit/Settings panels mounted and no route consolidation; Delivery 2 is a separately locked Sprint 30.
 
 The Sprint 28 v1.0 spec/kickoff were supplied on 2026-11-21, checked for known secrets and credential patterns, and copied byte-for-byte from Downloads. They control Home quick stats/buttons, ledger profit parity and moving charts to Profit (D-147).
 

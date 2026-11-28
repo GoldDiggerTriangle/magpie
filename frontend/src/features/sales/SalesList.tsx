@@ -4,16 +4,15 @@ import { Link } from "react-router-dom";
 import { listSales } from "../../api/sales";
 import { AuthRequiredState } from "../../components/AuthRequiredState";
 import { EmptyState } from "../../components/EmptyState";
+import { MenuPageHeader } from "../../components/MenuPage";
 
 export function SalesList() {
   const sales = useQuery({ queryKey: ["sales"], queryFn: listSales });
 
   return (
     <div className="mx-auto w-full max-w-7xl p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="page-title">Sales</h1>
-        <p className="mt-1 text-sm text-slate-500">{sales.data?.count ?? 0} records</p>
-      </div>
+      <MenuPageHeader title="Sales" purpose="Past sales, their fees and profit." />
+      <p className="mt-4 text-sm">{sales.data?.count ?? 0} records</p>
 
       <div className="mt-6 hidden overflow-x-auto rounded border border-slate-800 bg-slate-900 sm:block">
         <table className="w-full min-w-[860px] text-left text-sm">
@@ -21,11 +20,11 @@ export function SalesList() {
             <tr>
               <th className="px-4 py-3">Date</th>
               <th className="px-4 py-3">Item</th>
-              <th className="px-4 py-3">Qty</th>
-              <th className="px-4 py-3">Gross</th>
-              <th className="px-4 py-3">Net</th>
+              <th className="px-4 py-3">Quantity</th>
+              <th className="px-4 py-3">Sale proceeds</th>
+              <th className="px-4 py-3">After fees &amp; postage</th>
               <th className="px-4 py-3">Cost</th>
-              <th className="px-4 py-3">P&L</th>
+              <th className="px-4 py-3">Profit</th>
               <th className="px-4 py-3">State</th>
             </tr>
           </thead>
@@ -35,7 +34,7 @@ export function SalesList() {
                 <td className="px-4 py-3">{sale.sale_date}</td>
                 <td className="px-4 py-3">
                   {sale.item ? (
-                    <Link className="text-cyan-200 hover:text-cyan-100" to={`/inventory/${sale.item}`}>
+                    <Link className="inline-flex min-h-11 items-center text-cyan-200 hover:text-cyan-100" to={`/inventory/${sale.item}`}>
                       {sale.item_sku} {sale.item_title ? `- ${sale.item_title}` : ""}
                     </Link>
                   ) : (
@@ -45,9 +44,9 @@ export function SalesList() {
                 <td className="px-4 py-3">{sale.quantity}</td>
                 <td className="px-4 py-3">${sale.effective_revenue ?? sale.sale_price}</td>
                 <td className="px-4 py-3">{sale.net_proceeds == null ? "Unknown" : `$${sale.net_proceeds}`}<p className="text-xs">{sale.fee_label}</p></td>
-                <td className="px-4 py-3">{sale.allocated_cost_basis ? `$${sale.allocated_cost_basis}` : "-"}</td>
-                <td className="px-4 py-3">{sale.realised_profit ? `$${sale.realised_profit}` : "-"}</td>
-                <td className="px-4 py-3">{sale.is_superseded ? "Superseded" : sale.corrected_from ? "Correction" : "Active"}</td>
+                <td className="px-4 py-3">{sale.allocated_cost_basis == null ? "Unknown" : `$${sale.allocated_cost_basis}`}</td>
+                <td className="px-4 py-3">{sale.realised_profit == null ? "Unknown" : `$${sale.realised_profit}`}</td>
+                <td className="px-4 py-3">{sale.is_superseded ? "Superseded" : sale.corrected_from ? "Correction" : "Current record"}</td>
               </tr>
             ))}
           </tbody>
@@ -62,7 +61,7 @@ export function SalesList() {
                 <p className="font-mono text-sm text-slate-100">{sale.sale_date}</p>
                 <p className="mt-1 break-words text-sm">
                   {sale.item ? (
-                    <Link className="text-cyan-200 hover:text-cyan-100" to={`/inventory/${sale.item}`}>
+                    <Link className="inline-flex min-h-11 items-center text-cyan-200 hover:text-cyan-100" to={`/inventory/${sale.item}`}>
                       {sale.item_sku} {sale.item_title ? `- ${sale.item_title}` : ""}
                     </Link>
                   ) : (
@@ -71,15 +70,15 @@ export function SalesList() {
                 </p>
               </div>
               <span className="shrink-0 rounded border border-slate-700 px-2 py-1 text-xs text-slate-300">
-                {sale.is_superseded ? "Superseded" : sale.corrected_from ? "Correction" : "Active"}
+                {sale.is_superseded ? "Superseded" : sale.corrected_from ? "Correction" : "Current record"}
               </span>
             </div>
             <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
-              <MobileMetric label="Qty" value={String(sale.quantity)} />
-              <MobileMetric label="Gross" value={`$${sale.effective_revenue ?? sale.sale_price}`} />
-              <MobileMetric label="Net" value={sale.net_proceeds == null ? "Unknown" : `$${sale.net_proceeds}`} />
-              <MobileMetric label="Cost" value={sale.allocated_cost_basis ? `$${sale.allocated_cost_basis}` : "-"} />
-              <MobileMetric label="P&L" value={sale.realised_profit ? `$${sale.realised_profit}` : "-"} />
+              <MobileMetric label="Quantity" value={String(sale.quantity)} />
+              <MobileMetric label="Sale proceeds" value={`$${sale.effective_revenue ?? sale.sale_price}`} />
+              <MobileMetric label="After fees & postage" value={sale.net_proceeds == null ? "Unknown" : `$${sale.net_proceeds}`} />
+              <MobileMetric label="Cost" value={sale.allocated_cost_basis == null ? "Unknown" : `$${sale.allocated_cost_basis}`} />
+              <MobileMetric label="Profit" value={sale.realised_profit == null ? "Unknown" : `$${sale.realised_profit}`} />
             </dl>
             <p className="mt-2 text-sm">{sale.fee_label}</p>
           </article>

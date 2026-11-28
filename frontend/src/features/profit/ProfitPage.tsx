@@ -9,6 +9,7 @@ import { getProfitLedger, profitLedgerCsvUrl } from "../../api/profit";
 import { AuthRequiredState } from "../../components/AuthRequiredState";
 import { EmptyState } from "../../components/EmptyState";
 import { FeeAdjustmentControl } from "../../components/FeeAdjustmentControl";
+import { MenuPageHeader, MenuTabs, MenuTabPanel, profitTabs, useMenuTabs } from "../../components/MenuPage";
 import type { BuyMoreGroup, CashLockBucket, FinancialYearOption, ProfitLedger, ProfitLedgerRow, ProfitSummary } from "../../types";
 
 const currencyFormatter = new Intl.NumberFormat("en-AU", {
@@ -24,32 +25,20 @@ export function ProfitPage() {
   const range = params.get("range") || "all";
   const [staleDays, setStaleDays] = useState(90);
   const [fy, setFy] = useState("");
+  const tabs = useMenuTabs(profitTabs);
   const ledger = useQuery({
     queryKey: ["profit-ledger", staleDays, fy, range],
     queryFn: () => getProfitLedger({ stale_days: staleDays, fy: fy || undefined, range: range === "all" ? undefined : range })
   });
-
-  if (ledger.error) {
-    return (
-      <ProfitFrame>
-        <AuthRequiredState detail="The profit ledger needs your Magpie session. Sign in, then return to Profit." />
-      </ProfitFrame>
-    );
-  }
 
   const data = ledger.data;
   const selectedFy = data?.financial_years.selected.id ?? fy;
 
   return (
     <ProfitFrame>
-      <header className="profit-hero">
-        <div>
-          <p className="ledger-kicker">Profit intelligence</p>
-          <h1 className="ledger-title">Realised profit ledger</h1>
-          <p className="ledger-subtitle">
-            Owned sales only. Revenue is seller-receives; fees are labelled recorded, calculated, legacy or unknown.
-          </p>
-        </div>
+      <MenuPageHeader title="Profit" purpose="Owned sales, costs and realised profit." />
+      {ledger.error ? <p role="status">{data ? "Ledger refresh failed. Previously loaded figures are still shown." : "The ledger is unavailable."}</p> : null}
+      <p className="mt-4">Revenue is seller-receives; fees are labelled recorded, calculated, legacy or unknown.</p>
         <div className="profit-controls">
           <label><span>Profit period</span><select value={range} onChange={event => { const next = new URLSearchParams(params); next.set("range", event.target.value); setParams(next); }}><option value="all">All time</option><option value="this_month">This month</option></select></label>
           <label>
@@ -73,14 +62,15 @@ export function ProfitPage() {
             </select>
           </label>
         </div>
-      </header>
+      <MenuTabs id="Profit" tabs={profitTabs} active={tabs.active} onSelect={tabs.select} />
+      {(data?.summary.unknown_fee_sale_count ?? 0) > 0 ? <WarningLine>Unknown fees: those rows are excluded from profit totals. Totals include known fees only.</WarningLine> : null}
 
-      {ledger.isLoading || !data ? (
+      <MenuTabPanel page="Profit" tab="ledger" active={tabs.active}>
+      {ledger.error && !data ? <AuthRequiredState detail="The profit ledger needs your Magpie session. Sign in, then return to Profit." /> : ledger.isLoading || !data ? (
         <ProfitSkeleton />
       ) : (
         <>
           <div id="profit-summary"><SummaryTiles summary={data.summary} velocity={data.velocity} cashLocked={data.cash_lock.total_known_cash_locked} /></div>
-          {(data.summary.unknown_fee_sale_count ?? 0) > 0 ? <WarningLine>Unknown fees: those rows are excluded from profit totals. Totals include known fees only.</WarningLine> : null}
           <section className="profit-section">
             <div className="profit-section-header">
               <div>
@@ -126,7 +116,12 @@ export function ProfitPage() {
             <BuyMoreList groups={data.buy_more.groups} />
           </section>
 
-          <section className="profit-section" id="fy-export">
+        </>
+      )}
+      </MenuTabPanel>
+      <MenuTabPanel page="Profit" tab="charts" active={tabs.active}><ChartsAndTrends /></MenuTabPanel>
+      <MenuTabPanel page="Profit" tab="export" active={tabs.active}>
+        {data ? <section className="profit-section" id="fy-export">
             <div className="profit-section-header">
               <div>
                 <p className="ledger-kicker">Financial year</p>
@@ -140,10 +135,8 @@ export function ProfitPage() {
             <p className="profit-warning-text">{data.not_tax_advice_label}</p>
             {(data.financial_years.summary.unknown_fee_sale_count ?? 0) > 0 ? <WarningLine>Unknown-fee rows are excluded from profit totals; fee totals include known fees only.</WarningLine> : null}
             <FySummary option={data.financial_years.selected} summary={data.financial_years.summary} />
-          </section>
-        </>
-      )}
-      <ChartsAndTrends />
+          </section> : ledger.error ? <AuthRequiredState detail="The accountant export needs your Magpie session. Sign in, then return to Profit." /> : <ProfitSkeleton />}
+      </MenuTabPanel>
     </ProfitFrame>
   );
 }

@@ -55,7 +55,7 @@ export function EbayConnectionBanner() {
     {data.refresh.state === "expired" ? <p>Seller authorisation has expired. Reconnect eBay.</p> : data.refresh.expiring_soon ? <p>Seller authorisation expires soon: {date(data.refresh.expires_at)}. Reconnect before expiry.</p> : null}
     {data.legacy_refresh_failure_unverified ? <p>A previous renewal failure has not been diagnosed. Check connection before deciding whether to reconnect.</p> : null}
     {alerts.map((value) => <EbayDiagnostics key={value.operation} value={value} />)}
-    <a className="row-link min-h-11" href="/settings/ebay">{!data.connected || data.refresh.state === "expired" || alerts.some((row) => row.issues.some((i) => i.kind === "reconnect")) ? "Reconnect eBay" : "Check eBay connection in Settings"}</a>
+    <a className="row-link min-h-11" href={!data.connected || data.refresh.state === "expired" || alerts.some((row) => row.issues.some((i) => i.kind === "reconnect")) ? "/settings/ebay#ebay-connect" : "/settings/ebay#connection-health"}>{!data.connected || data.refresh.state === "expired" || alerts.some((row) => row.issues.some((i) => i.kind === "reconnect")) ? "Reconnect eBay" : "Check eBay connection in Settings"}</a>
   </aside>;
 }
 
@@ -85,7 +85,7 @@ export function EbayConnectionHealth({ compact = false }: { compact?: boolean })
     <p>{data.connected ? data.account : "Not connected"} · {data.marketplace} · {data.environment}</p>
     <p>Last checked: {data.checks.seller.completed_at ? date(data.checks.seller.completed_at) : "Not yet checked"}</p>
     {data.checks.seller.started_at && !data.checks.seller.completed_at ? <p>Check started {date(data.checks.seller.started_at)}; completion not confirmed.</p> : null}
-    {compact ? <><p>{data.alerts.length ? `${data.alerts.length} operation(s) need attention; unrelated successes do not clear failures.` : "No recorded current failures. Unchecked APIs are not proven healthy."}</p><a className="row-link min-h-11" href="/settings/ebay">Open connection health and checks</a></> : <>
+    {compact ? <><p>{data.alerts.length ? `${data.alerts.length} operation(s) need attention; unrelated successes do not clear failures.` : "No recorded current failures. Unchecked APIs are not proven healthy."}</p><a className="row-link min-h-11" href="/settings/ebay#connection-health">Open connection health and checks</a></> : <>
       <div className="flex min-w-0 flex-wrap gap-3"><button className="btn-secondary gap-2" type="button" disabled={check.isPending || throttled} onClick={() => check.mutate()}><RefreshCw size={18} aria-hidden="true" />{check.isPending ? "Checking connection..." : "Check connection"}</button><a className="row-link min-h-11" href="/settings/ebay#ebay-connect">Reconnect eBay</a></div>
       {throttled ? <p>Next check available {date(next)}. Checks are limited to once every five minutes.</p> : null}
       {check.error ? <p role="alert">{check.error instanceof ApiError && check.error.status === 429 ? "Connection check throttled. The saved results are shown below." : "Connection check did not finish. No listing action was requested."}</p> : null}

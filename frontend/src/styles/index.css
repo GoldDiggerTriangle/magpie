@@ -2813,3 +2813,23 @@
 .listing-review button { min-height: 44px; }
 .listing-review button:not(.btn-icon) { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .listing-review dl, .listing-review dd { min-width: 0; }
+
+/* Menu sections stay mounted; only the active panel participates in layout. */
+.menu-page-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #cbd5e1; }
+.menu-page-header p { margin-top: 0.5rem; color: #475569; }
+.menu-page-header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; max-width: 100%; }
+.menu-tabs-shell { display: flex; align-items: stretch; gap: 0.25rem; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 25; min-width: 0; margin: 1rem 0; border-bottom: 1px solid #64748b; background: #fff; }
+.menu-tabs { position: relative; display: flex; flex: 1; min-width: 0; gap: 0.25rem; overflow-x: auto; scrollbar-width: thin; }
+.menu-tabs [role="tab"] { flex: 0 0 auto; min-width: 0; max-width: 100%; min-height: 48px; padding: 0.75rem; font-size: 1rem; line-height: 1.25; font-weight: 700; white-space: normal; overflow-wrap: anywhere; border-bottom: 3px solid transparent; color: #334155; }
+.menu-tabs [aria-selected="true"] { background: #eff6ff; border-bottom-color: #1d4ed8; color: #1d4ed8; }
+.menu-tabs [role="tab"]:focus-visible { outline: 2px solid #1d4ed8; outline-offset: -3px; }
+.menu-tabs-shell .menu-tab-scroll { flex: 0 0 44px; width: 44px; min-width: 44px; min-height: 48px; padding: 0; margin: 0; }
+.menu-tab-panel { min-width: 0; }
+.menu-tab-panel summary { min-height: 44px; align-content: center; }
+.menu-tab-panel .profit-ledger-row a, .menu-tab-panel .ledger-table a { display: inline-flex; align-items: center; min-height: 44px; }
+.menu-tab-panel[hidden] { display: none !important; }
+.menu-panel-content { min-width: 0; display: grid; gap: 1rem; scroll-margin-top: 5rem; }
+.menu-panel-content [id] { scroll-margin-top: 5rem; }
+.menu-urgent:empty { display: none; }
+.menu-urgent > p { margin-top: 1rem; padding: 0.75rem; border-left: 4px solid #b45309; background: #fffbeb; color: #78350f; overflow-wrap: anywhere; }
+@media (max-width: 639px) { .menu-page-header { flex-wrap: wrap; } }

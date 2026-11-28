@@ -68,3 +68,38 @@ The trigger is several screens needing unsaved-work rules and possible Settings/
 - No fresh suite or dual-Validation claim: historical code baseline `6a824671` / [Validation44900255869](https://github.com/GoldDiggerTriangle/magpie/actions/runs/44900255869) passed both lanes before this docs-only audit (SQLite565/1 existing skip, PostgreSQL553/13 existing skips, frontend257/browser44). New implementation and new eleven-screen CI gate belong to later authorised phases.
 
 **Remaining:** Regan/Claude review this audit, choose per-screen changes and decide one delivery or two. No deployment/restart/phone check is needed for this documentation-only Phase 0. STOP; do not start Phase 1 without a separate instruction.
+
+## 2026-11-28: Delivery 1 Built - Awaiting Restart And Phone Acceptance
+
+**Sprint 29 remains OPEN. Delivery 1 only; no Sprint 30 work.** Regan reviewed Phase0 and selected the biggest wins first. The earlier proposal above is historical, not the current authorisation: spec v1.1 section8 now controls the five-screen delivery. Independent review and owner trade-off decisions remain outstanding.
+
+### Contract And Scope
+
+- Downloads `SPRINT_29_SPEC (1).md` / `SPRINT_29_KICKOFF (1).md`, both v1.1, copied byte-for-byte to the existing canonical names; README updated. Source and staged-blob comparison required before commit.
+- `MASTER_HANDOFF_UPDATE_2026-11-28_SPRINT29_PHASE0_REVIEW.md`: all seven Find texts matched exactly once on v5.12, then replaced verbatim to v5.13. Only the required own section9 completion line is added separately. No independent rewrite of locked decisions/log history.
+- Shared pattern on Items, Sales, eBay hub, Profit and Settings only. No backend, dependency, migration, Home/item layout, two-row nav, sale/profit calculation, listing gate, price-source or eBay action change. No route consolidation or control retirement.
+
+### Delivery 1 Checklist (Spec Section 8)
+
+| Item | Status | Evidence |
+|---|---|---|
+| 1. Shared flexible header / purpose, zero-or-one primary action | PASS automated | `MenuPageHeader`; all five screens use it, including hub loading/unavailable states. Sales remains history-only, without an invented action. Normal/larger geometry captures and browser tests. |
+| 2. Items / Sales / hub, URL pagination and honest labels | PASS automated | Items title, named filters and plain status choices; Next/Previous/filter changes preserve correct URL/Back/Forward. Invalid pages safely request1. Sales labels distinguish sale proceeds, after fees AND postage, unknown cost/profit and known zero. Hub urgent connection/publish groups precede full summaries; failed/uncertain results remain distinct and local records are not called live-verified. |
+| 3. Profit three tabs, all mounted, deep links and financial parity | PASS automated | Ledger / Charts & trends / Accountant export; query-backed selection, all3 panels mounted, dirty adjustment and custom chart dates retained. Home monthly link, listing-priority and chart/export anchors select/reveal the correct section; conflicting tab/hash canonicalises to the anchor. CSV filters remain independent. Ledger failure does not orphan Charts. All existing financial assertions retained. |
+| 4. Settings eight named mounted sections, urgency and explicit actions | PASS automated | eBay connection / Connection health / Listing defaults / Publishing recovery / Fees & profit engine / AI provider / Order triage / Audit log. AI, defaults, fee-revision and order buffers survive all tab switches; secret input blank/write-only. Disconnected/reconnect, stuck publish and duplicate links remain above tabs and click to the correct section. No check/sync/reconcile/dismiss/save occurs on tab/arrow navigation. Confirmations and the two order-triage variants stay on their original routes. |
+| 5. Existing Sprint26 gate plus new inventory gate | PASS local; dual CI recorded below | Sprint26 inventory/e2e/behavioural files unchanged. Original256 source sites retained; all160 original five-screen sites have enabled rendered homes/destinations in the new gate;96 deferred-screen rows retain unchanged source/handlers. [Current-home checklist](SPRINT29_CONTROL_INVENTORY.md#delivery-1-implemented-homes-and-ci-gate-2026-11-28), [coverage](docs/evidence/sprint29/delivery1/inventory-coverage.json). Counts include composite/shared/desktop/mobile sites, not unique capabilities. |
+| 6. Same-protocol remeasurement / trade-offs | PASS measurement; OWNER DECISION PENDING | [Full before/after tables](SPRINT29_DELIVERY1_MEASUREMENTS.md), all23 families /92 endpoints usable, same frozen data and four viewport/text formats. Shorter Profit/Settings pages add a tab activation for several tasks; horizontal panning is explicitly excluded by the original protocol, not claimed free. Items/Sales/hub get taller, and some within-Ledger/Orders access needs more scroll. Regan must decide these trade-offs. |
+
+### Geometry, State And Regression Evidence
+
+- [80-image index](docs/evidence/sprint29/delivery1/SCREENSHOTS.md) and [SHA256/dimension manifest](docs/evidence/sprint29/delivery1/manifest.json):36 main-state,36 non-default-tab and8 expanded Settings captures.320/390px, root16/20px; no document horizontal overflow in measured main/tab states. These are Chromium replay captures, not iPhone acceptance.
+- Long tab names wrap inside their strip; the selected tab is revealed after selection AND viewport resize. Regression checks cover selected-label bounds, 44px tab targets, Sales item links and Profit/Settings disclosure targets. Sprint27 keyboard/nav logic is unchanged.
+- Dirty buffers are retained by keeping panels mounted, not by submitting or flushing them. Existing defaults-editor close-unmount, changed-data overwrite effects and route-away/Back loss remain expressly deferred under spec8. Secret fields are never seeded or made readable.
+- Existing test assertions remain, including copy packs, take-down checklist, Home full sale path, chart/export independence, item-page state matrix and publishing/quantity safeguards. Sprint28's existing export comparison now explicitly selects Export and Charts tabs; its financial/destination assertions are not removed or weakened.
+- Test-only probes connect original source IDs to actual controls, including shared full-health controls now at Settings -> Connection health and editor-only dependency sites in their existing editor. The supplemental `/probe/editor` fixture is not a new production route or a claim that those fields are Settings controls.
+
+### Safety And Remaining Acceptance
+
+All measurement API responses are frozen local replay. No live save, check, sync, reconcile, publish, metadata refresh, OAuth start, eBay/provider call, migration, service restart or user-variable change. Completed-stage diagnostics, source/import/secret verification and the production static deployment record are cited in the completion entry below. Live schema/business data are not edited.
+
+**Remaining:** latest dual Validation success; frontend static deployment; Regan's Administrator restart and hard-refresh; real iPhone checks/screenshots for all five changed screens, old links and dirty tabs; Regan's decision on the measured trade-offs; then independent review before CLOSED. This task stops for that acceptance and does not start Sprint30.

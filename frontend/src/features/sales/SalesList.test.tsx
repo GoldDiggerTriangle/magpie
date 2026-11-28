@@ -70,4 +70,12 @@ test("shows an eBay resolved external sale on the Sales screen", async () => {
   expect((await screen.findAllByText("External sale")).length).toBeGreaterThan(0);
   expect(screen.getAllByText("$99.00").length).toBeGreaterThan(0);
   expect(screen.getAllByText("$89.00").length).toBeGreaterThan(0);
+  expect(screen.getAllByText("After fees & postage").length).toBeGreaterThan(0);
+});
+
+test("known zero profit stays a money figure while an unknown cost stays unknown", async () => {
+  mocks.listSales.mockResolvedValue({ count: 1, next: null, previous: null, results: [{ ...sale, realised_profit: "0.00" }] });
+  renderSalesList();
+  expect((await screen.findAllByText("$0.00")).length).toBeGreaterThan(0);
+  expect(screen.getAllByText("Unknown").length).toBeGreaterThan(0);
 });
