@@ -32,8 +32,12 @@ test("five-screen inventory gate: every original control has a usable rendered h
       if (enabled || !seen.has(id)) seen.set(id, { tag, destination: href, enabled, home });
     }
   }
-  await openMenu(page, "/inventory", { inventory: true, paginated: true }); await collect("Items / page 1");
-  await page.getByRole("button", { name: "Next", exact: true }).click(); await collect("Items / page 2");
+  await openMenu(page, "/inventory", { inventory: true, paginated: true });
+  await expect(page.getByRole("button", { name: "Next", exact: true })).toBeEnabled();
+  await collect("Items / page 1");
+  await page.getByRole("button", { name: "Next", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Previous", exact: true })).toBeEnabled();
+  await collect("Items / page 2");
   for (const width of [390, 1440]) { await page.setViewportSize({ width, height: 844 }); await openMenu(page, "/sales"); await collect(`Sales / ${width}px`); }
   await page.setViewportSize({ width: 390, height: 844 });
   await openMenu(page, "/profit", { inventory: true });
@@ -53,6 +57,7 @@ test("five-screen inventory gate: every original control has a usable rendered h
   await openMenu(page, "/ebay", { hubUnavailable: true }); await page.getByRole("button", { name: "Retry", exact: true }).waitFor(); await collect("Hub / unavailable owned records / retry");
   await openMenu(page, "/settings/ebay", { inventory: true });
   await page.getByRole("button", { name: "Connect", exact: true }).click();
+  await expect(page.locator('a[href="/fixture-consent"]')).toBeVisible();
   await page.getByLabel("Redirected URL", { exact: true }).fill("/fixture-return"); await collect("Settings / connection / mocked consent");
   for (const name of ["Connection health", "Listing defaults", "Publishing recovery", "Fees & profit engine", "AI provider", "Order triage", "Audit log"]) {
     await chooseTab(page, name);
@@ -101,5 +106,5 @@ test("five-screen inventory gate: every original control has a usable rendered h
   await info.attach("inventory-coverage", { path: report, contentType: "application/json" });
   const missing = required.filter(row => !seen.has(row.id));
   expect(missing.map(row => `${row.id} ${row.component} ${row.tag}`)).toEqual([]);
-  expect([...seen.values()].filter(row => !row.enabled)).toEqual([]);
+  expect([...seen].filter(([, row]) => !row.enabled).map(([id, row]) => ({ id, ...row }))).toEqual([]);
 });

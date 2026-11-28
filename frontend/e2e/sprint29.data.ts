@@ -17,6 +17,8 @@ export async function openMenu(page: Page, entry: string, options: { urgent?: bo
     if (path.startsWith("/media/")) return route.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100" height="100" fill="#cbd5e1"/></svg>' });
     if (!path.startsWith("/api/")) return route.continue();
     calls.push(`${req.method()} ${path}${url.search}`);
+    // Exercise result-state waits even when a CI runner renders faster than APIs.
+    if (options.inventory && (path === "/api/items/" || path.includes("/category-children/") || path.endsWith("/preview/"))) await new Promise(resolve => setTimeout(resolve, 40));
     if (options.hubUnavailable && path === "/api/ebay/hub/") return route.fulfill({ status: 503, json: { detail: "Synthetic unavailable hub records" } });
     if (options.permission && path === "/api/ebay/connection-health/") return route.fulfill({ status: 403, json: { detail: "Synthetic session restriction" } });
     let value: any = clone(snapshots[path + url.search] ?? byPath.get(path) ?? null);
